@@ -1,5 +1,80 @@
-python -c "from fintel_v6.common.settings import DATA; p=DATA/'silver'/'news'; print('Table:',p); print('Exists:',p.exists()); print('Delta log exists:',(p/'_delta_log').exists()); print('Delta log files:',list((p/'_delta_log').glob('*.json')))"
 
-python -c "from fintel_v6.common.settings import DATA; from deltalake import DeltaTable; p=DATA/'silver'/'news'; print('Delta version:',DeltaTable(str(p)).version())"
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>python -c "from fintel_v6.common.settings import DATA; p=DATA/'silver'/'news'; print('Table:',p); print('Exists:',p.exists()); print('Delta log exists:',(p/'_delta_log').exists()); print('Delta log files:',list((p/'_delta_log').glob('*.json')))"
+Table: C:\Users\2000209445\Desktop\New_folder\app\.fintel-v6\sim\silver\news
+Exists: True
+Delta log exists: True
+Delta log files: []
 
-python -c "from fintel_v6.common.spark import session; from fintel_v6.common.settings import DATA; s=session(); p=DATA/'silver'/'news'; print('URI:',p.as_uri()); s.read.format('delta').load(p.as_uri()).show(); s.stop()"
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>python -c "from fintel_v6.common.settings import DATA; from deltalake import DeltaTable; p=DATA/'silver'/'news'; print('Delta version:',DeltaTable(str(p)).version())"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\2000209445\Desktop\New_folder\.venv-v6\Lib\site-packages\deltalake\table.py", line 164, in __init__
+    self._table = RawDeltaTable(
+                  ^^^^^^^^^^^^^^
+_internal.TableNotFoundError: Generic delta kernel error: No files in log segment
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>python -c "from fintel_v6.common.spark import session; from fintel_v6.common.settings import DATA; s=session(); p=DATA/'silver'/'news'; print('URI:',p.as_uri()); s.read.format('delta').load(p.as_uri()).show(); s.stop()"
+:: loading settings :: url = jar:file:/C:/Users/2000209445/Desktop/New_folder/.venv-v6/Lib/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: C:\Users\2000209445\.ivy2\cache
+The jars for the packages stored in: C:\Users\2000209445\.ivy2\jars
+io.delta#delta-spark_2.12 added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-20a36a50-a800-43a8-9bdf-032563bfc45e;1.0
+        confs: [default]
+        found io.delta#delta-spark_2.12;3.3.2 in central
+        found io.delta#delta-storage;3.3.2 in central
+        found org.antlr#antlr4-runtime;4.9.3 in central
+        found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.kafka#kafka-clients;3.4.1 in central
+        found org.lz4#lz4-java;1.8.0 in central
+        found org.xerial.snappy#snappy-java;1.1.10.5 in central
+        found org.slf4j#slf4j-api;2.0.7 in central
+        found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+        found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+        found commons-logging#commons-logging;1.1.3 in central
+        found com.google.code.findbugs#jsr305;3.0.0 in central
+        found org.apache.commons#commons-pool2;2.11.1 in central
+:: resolution report :: resolve 1264ms :: artifacts dl 101ms
+        :: modules in use:
+        com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+        commons-logging#commons-logging;1.1.3 from central in [default]
+        io.delta#delta-spark_2.12;3.3.2 from central in [default]
+        io.delta#delta-storage;3.3.2 from central in [default]
+        org.antlr#antlr4-runtime;4.9.3 from central in [default]
+        org.apache.commons#commons-pool2;2.11.1 from central in [default]
+        org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+        org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+        org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+        org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.lz4#lz4-java;1.8.0 from central in [default]
+        org.slf4j#slf4j-api;2.0.7 from central in [default]
+        org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+        ---------------------------------------------------------------------
+        |                  |            modules            ||   artifacts   |
+        |       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+        ---------------------------------------------------------------------
+        |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+        ---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-20a36a50-a800-43a8-9bdf-032563bfc45e
+        confs: [default]
+        0 artifacts copied, 14 already retrieved (0kB/30ms)
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+URI: file:///C:/Users/2000209445/Desktop/New_folder/app/.fintel-v6/sim/silver/news
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\2000209445\Desktop\New_folder\.venv-v6\Lib\site-packages\pyspark\sql\readwriter.py", line 307, in load
+    return self._df(self._jreader.load(path))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\New_folder\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\New_folder\.venv-v6\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [DELTA_TABLE_NOT_FOUND] Delta table `file:/C:/Users/2000209445/Desktop/New_folder/app/.fintel-v6/sim/silver/news` doesn't exist.
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>SUCCESS: The process with PID 26224 (child process of PID 15336) has been terminated.
+SUCCESS: The process with PID 15336 (child process of PID 23876) has been terminated.
+SUCCESS: The process with PID 23876 (child process of PID 23688) has been terminated.
