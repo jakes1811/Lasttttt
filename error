@@ -1,3 +1,14 @@
-set "PYSPARK_PYTHON=python.exe"
-set "PYSPARK_DRIVER_PYTHON=python.exe"
-python -m fintel_v6.supervisor
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>python -m fintel_v6.supervisor
+2026-12-07 02:26:20.028 IST INFO fintel_v6.common.infra PostgreSQL ready 0.3s after readiness checks began
+2026-12-07 02:26:20.029 IST WARNING fintel_v6.common.infra Kafka readiness pending after 0.3s: KafkaConfigurationError
+2026-12-07 02:26:22.032 IST WARNING fintel_v6.common.infra Kafka readiness pending after 2.3s: KafkaConfigurationError
+2026-12-07 02:26:24.039 IST WARNING fintel_v6.common.infra Kafka readiness pending after 4.3s: KafkaConfigurationError
+2026-12-07 02:26:26.045 IST WARNING fintel_v6.common.infra Kafka readiness pending after 6.3s: KafkaConfigurationError
+2026-12-07 02:26:28.050 IST WARNING fintel_v6.common.infra Kafka readiness pending after 8.3s: KafkaConfigurationError
+2026-12-07 02:26:30.053 IST WARNING fintel_v6.common.infra Kafka readiness pending after 10.3s: KafkaConfigurationError
+2026-12-07 02:26:32.060 IST WARNING fintel_v6.common.infra Kafka readiness pending after 12.3s: KafkaConfigurationError
+2026-12-07 02:26:34.068 IST WARNING fintel_v6.common.infra Kafka readiness pending after 14.4s: KafkaConfigurationError
+2026-12-07 02:26:36.073 IST WARNING fintel_v6.common.infra Kafka readiness pending after 16.4s: KafkaConfigurationError
+2026-12-07 02:26:38.076 IST WARNING fintel_v6.common.infra Kafka readiness pending after 18.4s: KafkaConfigurationError
+2026-12-07 02:26:40.079 IST WARNING fintel_v6.common.infra Kafka readiness pending after 20.4s: KafkaConfigurationError
+2026-12-07 02:26:42.082 IST WARNING fintel_v6.common.infra Kafka readiness pending after 22.4s: KafkaConfigurationError
