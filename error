@@ -10,3 +10,5 @@ set HF_HUB_OFFLINE=1
 python -c "from fintel_v6.silver.models import finbert; print(finbert(['Company profits increased significantly']))"
 
 python -m pytest -q tests_v6
+
+cd /d C:\kafka_2.13-4.4.0 && set KAFKA_HEAP_OPTS=-Xmx1G -Xms1G && bin\windows\kafka-server-start.bat config\server-clean.properties
