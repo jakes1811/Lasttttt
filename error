@@ -1,9 +1,39 @@
-python -c "from fintel_v6.common.settings import DATA; from datetime import datetime; p=DATA/'silver'/'news'; assert (p/'_delta_log').is_dir(); assert not any((p/'_delta_log').glob('*.json')); assert not any(p.rglob('*.parquet')); q=p.with_name('news_incomplete_'+datetime.now().strftime('%Y%m%d_%H%M%S')); p.rename(q); print('Incomplete table preserved at:',q)"
+set "VIRTUAL_ENV=%USERPROFILE%\Desktop\New_folder\.venv-v6"
+set "PATH=%VIRTUAL_ENV%\Scripts;%PATH%"
+set "PYSPARK_PYTHON=%VIRTUAL_ENV%\Scripts\python.exe"
+set "PYSPARK_DRIVER_PYTHON=%VIRTUAL_ENV%\Scripts\python.exe"
+set PYTHONFAULTHANDLER=1
+set PYTHONUNBUFFERED=1
+
+
+
+python --version
+where python
+
+notepad fintel_v6\common\spark.py
+
+
+def ensure(s, path, schema):
+    from delta.tables import DeltaTable
+
+    uri = Path(path).resolve().as_uri()
+
+    if not DeltaTable.isDeltaTable(s, uri):
+        (
+            DeltaTable.createIfNotExists(s)
+            .location(uri)
+            .addColumns(schema)
+            .execute()
+        )
+
+
+python -m compileall -q fintel_v6
+
+python -m pytest -q tests_v6
 
 python -c "from fintel_v6.common.spark import session,ensure; from fintel_v6.common.settings import DATA; from fintel_v6.silver.news import SCHEMA; from deltalake import DeltaTable; s=session(); p=DATA/'silver'/'news'; ensure(s,p,SCHEMA); print('Delta version:',DeltaTable(str(p)).version()); print('Spark row count:',s.read.format('delta').load(str(p)).count()); s.stop()"
 
-Only if Step 2 succeeds:
+python -c "from fintel_v6.common.spark import session; s=session(); print(s.sparkContext.parallelize([1,2,3]).map(lambda x:x*2).collect()); s.stop()"
 
 python -u -m fintel_v6.supervisor > windows_pipeline.log 2>&1
-
 
