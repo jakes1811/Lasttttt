@@ -1,1 +1,2 @@
 python -c "import psycopg; from fintel_v6.common.settings import DSN; from psycopg.conninfo import make_conninfo; c=psycopg.connect(make_conninfo(DSN,dbname='postgres'),autocommit=True); c.execute('CREATE DATABASE fintel'); c.close(); print('FINTEL DATABASE CREATED')"
+python -c "from fintel_v6.common.db import migrate; migrate(); print('POSTGRES CONNECTED - TABLES CREATED')"
