@@ -1,1 +1,1 @@
-python -c "from fintel_v6.common.db import migrate; migrate(); print('POSTGRES CONNECTED - TABLES CREATED')"
+python -c "from fintel_v6.common.settings import ROOT,DSN; from psycopg.conninfo import conninfo_to_dict; d=conninfo_to_dict(DSN); d.pop('password',None); print('Config file:',ROOT/'.env.v6'); print('Connection:',d)"
