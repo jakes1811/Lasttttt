@@ -1,9 +1,1 @@
-(.venv-v6) C:\Users\2000209445\Desktop\New folder (2)\app>python -c "from fintel_v6.common.db import migrate; migrate(); print('POSTGRES CONNECTED - TABLES CREATED')"
-Traceback (most recent call last):
-  File "<string>", line 1, in <module>
-  File "C:\Users\2000209445\Desktop\New folder (2)\app\fintel_v6\common\db.py", line 30, in migrate
-    with psycopg.connect(DSN,connect_timeout=4) as c:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\2000209445\Desktop\New folder (2)\.venv-v6\Lib\site-packages\psycopg\connection.py", line 126, in connect
-    raise last_ex.with_traceback(None)
-psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "fintel"
+python -c "from fintel_v6.common.db import migrate; migrate(); print('POSTGRES CONNECTED - TABLES CREATED')"
