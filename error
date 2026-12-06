@@ -1,1 +1,1 @@
-netstat -ano | findstr ":9092"
+python -c "from fintel_v6.common.settings import BROKER; print('Broker:',repr(BROKER)); from fintel_v6.common.infra import kafka_ready; kafka_ready(); print('KAFKA READY')"
