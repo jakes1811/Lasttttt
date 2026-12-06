@@ -1,2 +1,12 @@
-python -c "import psycopg; from fintel_v6.common.settings import DSN; from psycopg.conninfo import make_conninfo; c=psycopg.connect(make_conninfo(DSN,dbname='postgres'),autocommit=True); c.execute('CREATE DATABASE fintel'); c.close(); print('FINTEL DATABASE CREATED')"
-python -c "from fintel_v6.common.db import migrate; migrate(); print('POSTGRES CONNECTED - TABLES CREATED')"
+cd /d C:\kafka_2.13-4.4.0
+
+bin\windows\kafka-server-start.bat config\server-new.properties
+
+python -m fintel_v6.common.infra
+
+set MODEL_DEVICE=cpu
+set HF_HUB_OFFLINE=1
+
+python -c "from fintel_v6.silver.models import finbert; print(finbert(['Company profits increased significantly']))"
+
+python -m pytest -q tests_v6
