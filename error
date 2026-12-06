@@ -1,0 +1,37 @@
+
+(.venv-v6) C:\Users\2000209445\Desktop\New folder (2)\app>python -m pytest -q tests_v6
+..............................F....................                                                                                          [100%]
+==================================================================== FAILURES =====================================================================
+________________________________________________ test_pending_manifest_recovers_after_delta_commit ________________________________________________
+
+tmp_path = WindowsPath('C:/Users/2000209445/AppData/Local/Temp/pytest-of-2000209445/pytest-6/test_pending_manifest_recovers0')
+
+    def test_pending_manifest_recovers_after_delta_commit(tmp_path):
+        path=tmp_path/'state.json'
+        state=dict(id='app',batch=7,offsets={'0':10},pending={'batch':7,'end':{'0':20}})
+>       atomic_json(path,state)
+
+tests_v6\test_hybrid_migration.py:12:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/2000209445/AppData/Local/Temp/pytest-of-2000209445/pytest-6/test_pending_manifest_recovers0/state.json')
+value = {'batch': 7, 'id': 'app', 'offsets': {'0': 10}, 'pending': {'batch': 7, 'end': {'0': 20}}}
+
+    def atomic_json(path, value):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temp = path.with_suffix('.tmp')
+        with temp.open('w') as f:
+            json.dump(value, f)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(temp, path)
+>       fd = os.open(path.parent, os.O_RDONLY)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       PermissionError: [Errno 13] Permission denied: 'C:\\Users\\2000209445\\AppData\\Local\\Temp\\pytest-of-2000209445\\pytest-6\\test_pending_manifest_recovers0'
+
+fintel_v6\bronze\incremental.py:38: PermissionError
+============================================================= short test summary info =============================================================
+FAILED tests_v6/test_hybrid_migration.py::test_pending_manifest_recovers_after_delta_commit - PermissionError: [Errno 13] Permission denied: 'C:\\Users\\2000209445\\AppData\\Local\\Temp\\pytest-of-2000209445\\pytest-6\\test_pending_manif...
+1 failed, 50 passed in 15.49s
+
+(.venv-v6) C:\Users\2000209445\Desktop\New folder (2)\app>
