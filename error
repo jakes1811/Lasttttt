@@ -1,1 +1,15 @@
-python -c "from fintel_v6.common.settings import BROKER; print('Broker:',repr(BROKER)); from fintel_v6.common.infra import kafka_ready; kafka_ready(); print('KAFKA READY')"
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>python -c "from fintel_v6.common.settings import BROKER; print('Broker:',repr(BROKER)); from fintel_v6.common.infra import kafka_ready; kafka_ready(); print('KAFKA READY')"
+Broker: '127.0.0.1:9092'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from fintel_v6.common.settings import BROKER; print('Broker:',repr(BROKER)); from fintel_v6.common.infra import kafka_ready; kafka_ready(); print('KAFKA READY')
+                                                                                                                                 ~~~~~~~~~~~^^
+  File "C:\Users\2000209445\Desktop\New_folder\app\fintel_v6\common\infra.py", line 18, in kafka_ready
+    admin = KafkaAdminClient(bootstrap_servers=BROKER,
+                             api_version_auto_timeout_ms=3000,
+                             request_timeout_ms=8000)
+  File "C:\Users\2000209445\AppData\Roaming\Python\Python314\site-packages\kafka\admin\client.py", line 219, in __init__
+    raise KafkaConfigurationError("Unrecognized configs: {}".format(extra_configs))
+kafka.errors.KafkaConfigurationError: KafkaConfigurationError: Unrecognized configs: {'api_version_auto_timeout_ms'}
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>
