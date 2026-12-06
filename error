@@ -1,12 +1,12 @@
-git restore --source=977954f -- fintel_v6/bronze/incremental.py fintel_v6/silver/committed_files.py
-
-
-python -c "from pathlib import Path; files=[('fintel_v6/bronze/incremental.py','path.parent'),('fintel_v6/silver/committed_files.py','dest')]; exec('for name,target in files:\n p=Path(name)\n s=p.read_text()\n old=f\"    fd = os.open({target}, os.O_RDONLY)\\n    try:\\n        os.fsync(fd)\\n    finally:\\n        os.close(fd)\"\n assert old in s, name\n new=\"    if os.name != \'nt\':\\n\"+\"\\n\".join(\"    \"+line for line in old.splitlines())\n p.write_text(s.replace(old,new))\n print(\"PATCHED:\",name)')"
-
-
 python -m compileall -q fintel_v6
-
 python -m pytest -q tests_v6
 
+set V6_ENGINE_READY_TIMEOUT=600
+set "PYSPARK_PYTHON=python.exe"
+set "PYSPARK_DRIVER_PYTHON=python.exe"
+set HF_HUB_OFFLINE=1
+set MODEL_DEVICE=cpu
 
-python -m fintel_v6.supervisor
+python -u -m fintel_v6.supervisor > windows_pipeline.log 2>&1
+
+notepad windows_pipeline.log
