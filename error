@@ -1,38 +1,18 @@
+set "VIRTUAL_ENV=%USERPROFILE%\Desktop\New_folder\.venv-v6"
+set "PATH=%VIRTUAL_ENV%\Scripts;%PATH%"
+set "PYSPARK_PYTHON=%VIRTUAL_ENV%\Scripts\python.exe"
+set "PYSPARK_DRIVER_PYTHON=%VIRTUAL_ENV%\Scripts\python.exe"
 
-C:\Users\2000209445>cd /d "%USERPROFILE%\Desktop\New_folder"
+notepad ..\.venv-v6\Scripts\activate.bat
 
-C:\Users\2000209445\Desktop\New_folder>.venv-v6\Scripts\activate.bat
+set "VIRTUAL_ENV=%USERPROFILE%\Desktop\New_folder\.venv-v6"
 
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder>
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder>where python
-C:\Program Files\Python314\python.exe
-C:\Program Files\Python312\python.exe
-C:\Users\2000209445\AppData\Local\Microsoft\WindowsApps\python.exe
+set HF_HUB_OFFLINE=1
+set MODEL_DEVICE=cpu
+set LIVE_TICK=false
 
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder>python --version
-Python 3.14.7
+python -c "from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[2]').appName('WindowsTest').getOrCreate(); print('SPARK WORKING:',s.range(10).count()); s.stop()"
 
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder>.venv-v6\Scripts\python.exe --version
-Python 3.12.2
+python -c "from fintel_v6.common.spark import session; s=session(); print('DELTA SPARK WORKING:',s.range(10).count()); s.stop()"
 
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder>.venv-v6\Scripts\python.exe -c "import sys,kafka; print(sys.executable); print(kafka.__version__); print(kafka.__file__)"
-C:\Users\2000209445\Desktop\New_folder\.venv-v6\Scripts\python.exe
-2.3.3
-C:\Users\2000209445\Desktop\New_folder\.venv-v6\Lib\site-packages\kafka\__init__.py
-
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder>cd app
-
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>..\.venv-v6\Scripts\python.exe -c "from fintel_v6.common.infra import kafka_ready; kafka_ready(); print('KAFKA READY')"
-KAFKA READY
-
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>set "PYSPARK_PYTHON=python.exe"
-
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>set "PYSPARK_DRIVER_PYTHON=python.exe"
-
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>set HF_HUB_OFFLINE=1
-
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>set MODEL_DEVICE=cpu
-
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>set LIVE_TICK=false
-
-(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>
+python -m fintel_v6.supervisor
