@@ -1,18 +1,41 @@
-set "VIRTUAL_ENV=%USERPROFILE%\Desktop\New_folder\.venv-v6"
-set "PATH=%VIRTUAL_ENV%\Scripts;%PATH%"
-set "PYSPARK_PYTHON=%VIRTUAL_ENV%\Scripts\python.exe"
-set "PYSPARK_DRIVER_PYTHON=%VIRTUAL_ENV%\Scripts\python.exe"
-
-notepad ..\.venv-v6\Scripts\activate.bat
-
-set "VIRTUAL_ENV=%USERPROFILE%\Desktop\New_folder\.venv-v6"
-
+set V6_EXTERNAL_INFRA=true
+set V6_HYBRID=true
+set V6_COMMITTED_FILE_SOURCE=true
+set V6_RSS_DIRECT=true
+set V6_FINBERT_BATCH_WARMUP=true
+set V6_START_PRODUCERS_AFTER_ENGINE=true
+set V6_DELTA_RS_BRONZE=true
+set V6_DELTA_RS_STOCK=true
+set V6_DELTA_RS_NEWS=true
+set V6_SCHEDULER_POOLS=true
+set V6_DB_POOL=true
+set V6_DB_POOL_SIZE=6
+set V6_EXCLUSIVE_DELTA_WRITER=false
+set SEMANTIC_ENABLED=false
+set ACTIVE_LIMIT=51
+set NLP_CPU_THREADS=1
+set OMP_NUM_THREADS=1
+set MKL_NUM_THREADS=1
+set RAYON_NUM_THREADS=1
+set ARROW_IO_THREADS=1
+set TOKENIZERS_PARALLELISM=false
+set SPARK_MASTER=local[4]
+set SPARK_DRIVER_MEMORY=3g
+set SPARK_SHUFFLE_PARTITIONS=4
+set DELTA_SNAPSHOT_PARTITIONS=1
+set TRIGGER_SECONDS=0.5
+set GOLD_TRIGGER_SECONDS=60
+set STOCK_REJECT_TRIGGER_SECONDS=300
+set PYTHON_BRONZE_BATCH_SECONDS=0.25
+set PYTHON_BRONZE_NEWS_MAX_RECORDS=12
+set NEWS_MAX_FILES=1
+set V6_NO_DATA_MICROBATCHES=false
+set V6_ENGINE_READY_TIMEOUT=600
+set HADOOP_HOME=C:\hadoop
+set PATH=C:\hadoop\bin;%PATH%
+set PYSPARK_PYTHON=%VIRTUAL_ENV%\Scripts\python.exe
+set PYSPARK_DRIVER_PYTHON=%VIRTUAL_ENV%\Scripts\python.exe
+set STREAMLIT_PORT=8501
 set HF_HUB_OFFLINE=1
 set MODEL_DEVICE=cpu
 set LIVE_TICK=false
-
-python -c "from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[2]').appName('WindowsTest').getOrCreate(); print('SPARK WORKING:',s.range(10).count()); s.stop()"
-
-python -c "from fintel_v6.common.spark import session; s=session(); print('DELTA SPARK WORKING:',s.range(10).count()); s.stop()"
-
-python -m fintel_v6.supervisor
