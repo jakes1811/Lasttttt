@@ -1,5 +1,53 @@
-python -m fintel_v6.common.infra
+(.venv-v6) C:\Users\2000209445\Desktop\New folder (2)\app>
+(.venv-v6) C:\Users\2000209445\Desktop\New folder (2)\app>python -m fintel_v6.supervisor
+2026-12-07 02:21:43.019 IST INFO fintel_v6.common.infra PostgreSQL ready 0.2s after readiness checks began
+2026-12-07 02:21:43.025 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-07 02:21:43.028 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-07 02:21:43.028 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-07 02:21:43.051 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-07 02:21:43.054 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-07 02:21:43.054 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection.
+2026-12-07 02:21:43.063 IST INFO fintel_v6.common.infra Kafka partition readiness {'market-ticks-sim': '3/3', 'raw-news-events-sim': '3/3'}
+2026-12-07 02:21:43.063 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection.
+2026-12-07 02:21:43.063 IST INFO fintel_v6.common.infra Kafka ready 0.2s after readiness checks began
+2026-12-07 02:21:43.291 IST INFO fintel_v6.common.infra NSE registry ready 0.5s after readiness checks began
+2026-12-07 02:21:43.368 IST INFO __main__ START engine pid=28276
+\.venv-v6\Scripts\python.exe was unexpected at this time.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\2000209445\Desktop\New folder (2)\app\fintel_v6\engine.py", line 114, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\2000209445\Desktop\New folder (2)\app\fintel_v6\engine.py", line 17, in main
+    s=session(); install_handlers()
+      ^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\New folder (2)\app\fintel_v6\common\spark.py", line 32, in session
+    s=configure_spark_with_delta_pip(builder,extra_packages=['org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3']).getOrCreate()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\New folder (2)\.venv-v6\Lib\site-packages\pyspark\sql\session.py", line 497, in getOrCreate
+    sc = SparkContext.getOrCreate(sparkConf)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\New folder (2)\.venv-v6\Lib\site-packages\pyspark\context.py", line 515, in getOrCreate
+    SparkContext(conf=conf or SparkConf())
+  File "C:\Users\2000209445\Desktop\New folder (2)\.venv-v6\Lib\site-packages\pyspark\context.py", line 201, in __init__
+    SparkContext._ensure_initialized(self, gateway=gateway, conf=conf)
+  File "C:\Users\2000209445\Desktop\New folder (2)\.venv-v6\Lib\site-packages\pyspark\context.py", line 436, in _ensure_initialized
+    SparkContext._gateway = gateway or launch_gateway(conf)
+                                       ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\New folder (2)\.venv-v6\Lib\site-packages\pyspark\java_gateway.py", line 107, in launch_gateway
+    raise PySparkRuntimeError(
+pyspark.errors.exceptions.base.PySparkRuntimeError: [JAVA_GATEWAY_EXITED] Java gateway process exited before sending its port number.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\2000209445\Desktop\New folder (2)\app\fintel_v6\supervisor.py", line 98, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\2000209445\Desktop\New folder (2)\app\fintel_v6\supervisor.py", line 88, in main
+    supervise()
+  File "C:\Users\2000209445\Desktop\New folder (2)\app\fintel_v6\supervisor.py", line 50, in supervise
+    raise RuntimeError('Engine did not become ready before producer startup')
+RuntimeError: Engine did not become ready before producer startup
 
-python -m pytest -q tests_v6
-
-python -m fintel_v6.supervisor
+(.venv-v6) C:\Users\2000209445\Desktop\New folder (2)\app>
