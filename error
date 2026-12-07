@@ -1,397 +1,334 @@
+FinTel V6 – Local Performance Optimization & End-to-End Pipeline Execution
 
-BROOO 😭 Got you. Here's the complete handover of our current FinTel V6 debugging status. You can paste this directly into another AI so it can continue without making you explain everything again.
+Act as a Senior Data Engineer, Apache Spark Performance Engineer, Kafka Engineer, and PostgreSQL Specialist.
 
-### FinTel V6 – Current Status & Debugging Handover
+I have an existing FinTel V6 real-time financial news and stock market streaming pipeline. My friend ran the same project in GitHub Codespaces and achieved approximately 3–10 seconds of processing time. My local Windows machine is experiencing significantly slower processing.
 
-Partially working – Gold/serving and dashboard issues
+Your task is to thoroughly inspect, debug, optimize, and make the EXISTING FinTel V6 pipeline run efficiently on my local Windows machine.
 
-### 1\. Project environment
+1. CRITICAL RULES – PRESERVE EXISTING ARCHITECTURE
 
-| Item            | Current configuration           |
-| --------------- | ------------------------------- |
-| Project         | FinTel V6                       |
-| OS              | Windows 11                      |
-| Python          | Python 3.12 virtual environment |
-| Environment     | .venv-v6                        |
-| PostgreSQL      | PostgreSQL 18                   |
-| Database        | fintel_v6                       |
-| PostgreSQL user | postgres                        |
-| Schema          | fintel_v6_sim                   |
-| Kafka           | 127.0.0.1:9092                  |
-| Dashboard       | Streamlit, port 8501            |
-| Simulation mode | Enabled                         |
-| Supervisor      | python -m fintel_v6.supervisor  |
+Do NOT rewrite the project from scratch.
 
-Project directory:
+Do NOT remove existing modules, features, integrations, tables, or processing logic.
 
-```text
-C:\Users\2000209445\Desktop\New_folder\app
-```
+Do NOT replace the existing Kafka, Spark, Delta Lake, PostgreSQL, or Streamlit architecture.
 
-### 2\. Components confirmed working
+Preserve:
 
-The supervisor was started using:
+- Existing Kafka topics and producer-consumer flow.
+- Existing Bronze ingestion architecture.
+- Existing Silver Stock and Silver News processing.
+- Existing Gold aggregation and correlation logic.
+- Existing PostgreSQL schema and tables.
+- Existing Streamlit dashboard.
+- Existing simulation and live market data modes.
+- Existing Nifty 50 security registry and dynamic ticker subscriptions.
+- Existing audit logging and pipeline monitoring.
 
-```cmd
-python -m fintel_v6.supervisor
-```
+Make targeted changes only where necessary.
 
-Startup logs confirmed:
+Before modifying anything, inspect the complete repository and understand the existing data flow.
 
-* PostgreSQL ready.
+2. FIRST: PERFORM A COMPLETE PERFORMANCE AUDIT
 
-* Kafka connected.
+Inspect every relevant module, especially:
 
-* Kafka topics ready with 3/3 partitions.
+- Kafka producers and consumers.
+- Stock tick collection and publishing.
+- Bronze Stock and Bronze News.
+- Silver Stock and Silver News.
+- Gold aggregation and correlation.
+- PostgreSQL database writers.
+- Spark session configuration.
+- Streamlit dashboard queries.
+- Pipeline launcher and configuration files.
 
-* NSE registry initialized.
+Identify:
 
-* Spark engine started.
+1. Which components consume the most processing time.
+2. Whether Spark jobs are unnecessarily restarting.
+3. Whether Python UDFs or expensive operations are slowing down processing.
+4. Whether Kafka consumer lag is increasing.
+5. Whether PostgreSQL writes are blocking processing.
+6. Whether Delta operations are creating unnecessary overhead.
+7. Whether processing is synchronous when it could safely be parallelized.
+8. Whether checkpoints or watermark configurations are causing delays.
+9. Whether repeated database connections or Spark sessions are being created.
+10. Whether Windows-specific configuration is affecting performance.
 
-* Six streaming queries started.
+Create a performance report with:
 
-* News and stock producer processes launched.
+- Current processing time per component.
+- Identified bottleneck.
+- Root cause.
+- Proposed optimization.
+- Expected impact.
 
-* Dashboard process launched.
+Do not assume a bottleneck without examining the code and logs.
 
-### Latest December 7 execution evidence
+3. SILVER STOCK OPTIMIZATION
 
-Bronze ingestion working
+This is a priority.
 
-Examples from logs:
+My local logs indicate that some Silver Stock processing batches take approximately 20–30 seconds.
 
-```text
-PRODUCER_STOCK | SUCCESS
-input=52 output=52
-```
+Investigate:
 
-```text
-BRONZE_STOCK | SUCCESS
-input=14 output=14
-```
+- Kafka consumption and deserialization.
+- DataFrame creation.
+- Data validation and standardization.
+- Deduplication.
+- Unnecessary repartitioning.
+- Python-side loops.
+- Data conversion between Python and Spark.
+- Delta/PostgreSQL writing.
 
-```text
-BRONZE_NEWS | SUCCESS
-input=12 output=12
-```
+Optimize the processing to minimize unnecessary overhead.
 
-Other Bronze batches processed approximately 9–20 stock records and 12 news records per batch.
+Requirements:
 
-Tick clock also reported:
+- Preserve all existing stock validation rules.
+- Preserve deduplication correctness.
+- Do not lose stock ticks.
+- Maintain event timestamps.
+- Preserve symbol-level processing.
+- Avoid processing the same data repeatedly.
+- Maintain checkpoint recovery.
 
-```text
-TICK_CLOCK | SUCCESS
-slots=51
-```
+4. GOLD PROCESSING OPTIMIZATION
 
-Earlier Silver News processing:
+Investigate the Gold layer carefully.
 
-```text
-SILVER_NEWS | SUCCESS
-input=132 output=132
-duration=1581ms
-```
+Current architecture uses:
 
-Silver Stock processing:
+- Same-symbol correlation.
+- Same-event-time-window correlation.
+- Five-minute windows.
+- One-minute sliding intervals.
+- Ten-minute watermark.
 
-```text
-SILVER_STOCK_ARROW | SUCCESS
-input=2
-duration=30294ms
-collect_ms=29666ms
-delta_write_ms=627ms
-```
+Preserve these semantics.
 
-Important: Bronze ingestion is confirmed. Silver Stock has shown slow processing. Current Gold-to-serving completion is not confirmed.
+Optimize:
 
-### 3\. PostgreSQL database findings
+- Stream-stream joins.
+- State management.
+- Window aggregation.
+- Shuffles.
+- Unnecessary DataFrame actions.
+- Repeated PostgreSQL writes.
+- Batch processing.
 
-Successfully connected to PostgreSQL through:
+Do not change the business meaning of the Gold results to achieve faster execution.
 
-```cmd
-"C:\Program Files\PostgreSQL\18\bin\psql.exe" -U fintel -h localhost -p 5432 -d postgres
-```
+5. POSTGRESQL OPTIMIZATION
 
-Then connected to the database:
+PostgreSQL must receive processed records efficiently.
 
-```sql
-\c fintel_v6
-```
+Inspect all existing database writers.
 
-Actual schema:
+Improve:
 
-```text
-fintel_v6_sim
-```
-
-Fourteen tables exist:
+- Batch inserts.
+- Bulk upserts where appropriate.
+- Connection reuse.
+- Transaction handling.
+- Index usage.
+- Commit frequency.
+- Database connection pooling if applicable.
 
-```text
-alerts
-batch_audit
-gold_join
-gold_stock
-latest_market
-market_bars
-market_samples
-news
-pipeline_runs
-provider_status
-reference_prices
-securities
-serving_commits
-subscriptions
-```
+Preserve the existing schema and table names.
 
-### Actual record counts observed
+Do not truncate existing tables or delete existing data.
 
-| Table           | Records |
-| --------------- | ------- |
-| securities      | 2,641   |
-| provider_status | 100     |
-| news            | 0       |
-| gold_stock      | 0       |
-| gold_join       | 0       |
-| latest_market   | 0       |
-| market_bars     | 0       |
-| market_samples  | 0       |
-| serving_commits | 0       |
+Ensure failures are logged and retried safely without creating duplicate records.
 
-The 2,641 security records are not necessarily 2,641 unique active tickers.
+6. SPARK OPTIMIZATION FOR LOCAL WINDOWS
 
-### Provider status
+Inspect the current machine configuration and existing Spark setup.
 
-Query:
+Optimize:
 
-```sql
-SELECT kind, status, COUNT(*)
-FROM fintel_v6_sim.provider_status
-GROUP BY kind, status
-ORDER BY kind, status;
-```
+- Driver memory.
+- Executor configuration where applicable.
+- Shuffle partitions.
+- Default parallelism.
+- Adaptive Query Execution.
+- Serialization.
+- Garbage collection overhead.
+- Spark session reuse.
+- Delta configuration.
 
-Output:
+Do not blindly assign all available RAM to Spark.
 
-| Kind  | Status      | Count |
-| ----- | ----------- | ----- |
-| news  | FETCHED     | 50    |
-| stock | UNAVAILABLE | 50    |
+Ensure compatibility with the currently installed Python 3.12 environment and the project's existing PySpark and Delta Spark versions.
 
-Stock provider failures showed:
+Do not upgrade major dependencies without demonstrating that the upgrade is necessary.
 
-```text
-SSLError
-```
+7. KAFKA OPTIMIZATION
 
-News fetching was successful in the previous December 6 provider run.
+Inspect:
 
-However, December 7 logs subsequently showed successful stock producer and Bronze Stock batches, so the earlier SSL failures should not be treated as proof that all current stock publishing is failing.
+- Producer batching.
+- Consumer polling.
+- Consumer group configuration.
+- Offset commits.
+- Backpressure.
+- Topic partitions.
+- Consumer lag.
+- Retry handling.
 
-### 4\. Important discovery: PostgreSQL serving
+Preserve the existing topic names and message formats.
 
-The following query:
+Do not reduce the configured tick collection frequency simply to make performance numbers look better.
 
-```sql
-SELECT * FROM fintel_v6_sim.serving_commits;
-```
+8. STREAMLIT DASHBOARD
 
-returned:
+Ensure the dashboard reads from the correct PostgreSQL database and schema.
 
-```text
-(0 rows)
-```
+Verify that:
 
-Table structure:
+- Stock data appears.
+- News data appears.
+- Gold correlations appear.
+- Latest market values appear.
+- Sentiment information appears.
+- Dashboard charts refresh correctly.
 
-```text
-query_id     text
-batch_id     bigint
-committed_at timestamp with time zone
-```
+Optimize database queries and Streamlit caching.
 
-Gold Stock table structure:
+Avoid unnecessary full-table queries and repeated database connections.
 
-```text
-symbol
-window_start
-window_end
-open
-high
-low
-close
-tick_count
-volume
-volatility
-```
+Do not replace the existing dashboard design.
 
-Gold Stock primary key:
+9. PERFORMANCE TARGET
 
-```text
-(symbol, window_start)
-```
+My friend's Codespaces execution achieved approximately 3–10 seconds.
 
-This confirms that the tables exist but no serving commit records are visible in the database being inspected.
+Use this as a benchmarking target, not a guaranteed result.
 
-### Serving logs from the earlier startup
+Measure:
 
-```text
-SERVING_GOLD_STOCK | SUCCESS
-input=1 output=0
-```
+- Kafka ingestion latency.
+- Bronze batch duration.
+- Silver batch duration.
+- Gold batch duration.
+- PostgreSQL commit latency.
+- End-to-end event-to-dashboard latency.
 
-```text
-SERVING_NEWS | SUCCESS
-input=132 output=0
-```
+Distinguish between:
 
-```text
-SERVING_GOLD_JOIN | SUCCESS
-input=0 output=0
-```
+- Processing duration.
+- Micro-batch trigger interval.
+- Event-to-database latency.
+- Event-to-dashboard latency.
 
-These logs do not establish why records weren't inserted. Possible explanations include filtering, deduplication, checkpoint state, or a different database connection.
+Do not claim that the pipeline achieves 3–10 seconds unless actual measurements support it.
 
-### 5\. Database connection investigation
+10. TESTING AND VALIDATION
 
-Executed:
+Before considering the optimization complete:
 
-```sql
-SELECT
-    current_database(),
-    current_schema(),
-    current_user,
-    NOW();
-```
+1. Run existing unit tests.
+2. Run integration tests.
+3. Validate database connectivity.
+4. Validate Kafka connectivity.
+5. Verify stock ingestion.
+6. Verify news ingestion.
+7. Verify Silver outputs.
+8. Verify Gold outputs.
+9. Verify PostgreSQL records.
+10. Verify Streamlit dashboard rendering.
 
-Output:
+Check that no records are silently dropped.
 
-```text
-current_database = fintel_v6
-current_schema   = public
-current_user     = postgres
-```
+Compare before-and-after performance.
 
-Note: `public` being the current schema is not itself a problem because queries explicitly reference `fintel_v6_sim`.
+Provide actual measured results.
 
-Executed:
+11. IMPORTANT: FIX THE EXISTING DATA FLOW
 
-```sql
-SELECT
-    pid,
-    usename,
-    application_name,
-    state,
-    query
-FROM pg_stat_activity
-WHERE datname = 'fintel_v6';
-```
+My previous local database checks showed:
 
-Only one connection was visible:
+- provider_status: 100 records.
+- securities: 2641 records.
+- news: 0 records.
+- gold_stock: 0 records.
+- gold_join: 0 records.
+- latest_market: 0 records.
+- market_bars: 0 records.
+- market_samples: 0 records.
+- serving_commits: 0 records.
 
-```text
-29912 | postgres | psql | active
-```
+Provider status showed:
 
-This is inconclusive because serving connections may be short-lived.
+- News providers: FETCHED.
+- Stock providers: UNAVAILABLE.
+- Stock provider failures: SSLError.
 
-Also, `pipeline_runs` contains only two historical runs from December 6, both marked `STOPPED`, despite a supervisor startup on December 7. This raises a database configuration or run-registration question.
+These are historical diagnostic results, not necessarily the current state.
 
-### 6\. Dashboard status
+Investigate why provider success does not translate into actual persisted news and stock data.
 
-Dashboard URL:
+IMPORTANT:
 
-```text
-http://127.0.0.1:8501
-```
+- News FETCHED does not automatically mean news records were persisted.
+- Stock UNAVAILABLE must be investigated.
+- Check whether the SSL failures are certificate-related.
+- Fix certificate handling safely.
+- Do not disable SSL verification globally.
+- Inspect provider fallback mechanisms.
+- Preserve live and simulation modes.
 
-Dashboard screenshot showed:
+The pipeline must actually populate its intended database tables, not merely report successful provider checks.
 
-* Tracked securities: 50
+12. IMPLEMENTATION APPROACH
 
-* Positive sentiment: 0
+Work in this order:
 
-* Negative sentiment: 0
+PHASE 1 – Repository inspection and performance audit.
 
-* Neutral sentiment: 0
+PHASE 2 – Identify and fix critical ingestion and persistence failures.
 
-* Market prices blank
+PHASE 3 – Optimize Silver Stock and Gold processing.
 
-* Latest market news: No classified news available yet
+PHASE 4 – Optimize PostgreSQL and Spark.
 
-Supervisor logged:
+PHASE 5 – Optimize Kafka and dashboard queries.
 
-```text
-START dashboard pid=24020
-```
+PHASE 6 – Run complete end-to-end tests.
 
-Streamlit was launched by the supervisor, but its actual data queries and rendering have not been verified.
+PHASE 7 – Prepare a reliable Windows execution procedure.
 
-A separate test dashboard was suggested on port 8502, but it has not been confirmed running.
+Do not stop after producing recommendations. Implement the verified fixes.
 
-### 7\. Current diagnosis
+After every significant modification:
 
-The most important issue is downstream of Bronze ingestion.
+- Explain which file changed.
+- Explain why it changed.
+- Explain what was preserved.
+- Run relevant tests.
 
-Kafka → Bronze
+Do not make unrelated cosmetic changes.
 
-Confirmed working
+13. FINAL DELIVERABLE
 
-Bronze → Silver
+At completion, provide:
 
-Partially confirmed; stock performance issue
+1. Root causes of the original performance issues.
+2. All modified files.
+3. Exact changes made.
+4. Before-and-after performance comparison.
+5. Database row counts before and after testing.
+6. Kafka ingestion and consumer status.
+7. Spark processing status.
+8. Streamlit dashboard verification.
+9. Any remaining limitations.
+10. Exact commands to start the complete pipeline locally on Windows.
 
-Silver → Gold
+The ultimate objective is:
 
-Not producing visible PostgreSQL records
+A stable, reliable, fast, fully functioning FinTel V6 pipeline running LOCALLY on Windows, with real data flowing through Kafka → Bronze → Silver → Gold → PostgreSQL → Streamlit.
 
-Gold → PostgreSQL
-
-No visible serving records or commits
-
-PostgreSQL → Streamlit
-
-Dashboard has blank market/news sections
-
-### 8\. Files the next AI must inspect
-
-The following files were requested but have NOT yet been uploaded or inspected in this debugging session:
-
-```text
-fintel_v6/gold/incremental.py
-fintel_v6/common/db.py
-fintel_v6/common/settings.py
-fintel_v6/supervisor.py
-```
-
-Also inspect the actual dashboard module, wherever it exists in the project.
-
-### 9\. Immediate instructions for continuing
-
-Paste this instruction to the next AI:
-
-Continue debugging my existing FinTel V6 project. Do not rewrite the architecture.
-
-My immediate priority is getting the Streamlit dashboard working for a demo.
-
-Kafka and Bronze ingestion are confirmed working from December 7 logs. Silver News previously processed 132 records successfully. Silver Stock has a performance issue, taking around 30 seconds.
-
-PostgreSQL database `fintel_v6`, schema `fintel_v6_sim`, contains 14 tables. The securities table has 2,641 records and provider_status has 100 records. However, news, gold_stock, gold_join, latest_market, market_bars, market_samples and serving_commits all showed zero records.
-
-The earlier provider status table showed 50 news FETCHED and 50 stock UNAVAILABLE with SSLError, but subsequent December 7 logs showed successful stock producer and Bronze Stock batches.
-
-Earlier serving logs showed input records but zero output. The actual cause has not been identified.
-
-First inspect:
-1. fintel_v6/gold/incremental.py
-2. fintel_v6/common/db.py
-3. fintel_v6/common/settings.py
-4. fintel_v6/supervisor.py
-5. The Streamlit dashboard module.
-
-Trace the real database connection, Delta source locations, Gold processing, serving checkpoints and SQL writes.
-
-Identify the precise bug before changing code. Preserve existing working Kafka, Bronze and Silver components. Do not delete checkpoints or data. Prioritise a safe fix that gets stock prices and news displaying in Streamlit.
-
-My final recommendation: Don't spend time fixing the old SSL provider errors first. The December 7 logs prove stock records are entering Bronze. Investigate why those records aren't reaching Gold and PostgreSQL, then make Streamlit read the correct serving tables.
-
-Good luck with your demo! ❤️
+Prioritize correctness, data persistence, and reliability before raw speed.
