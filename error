@@ -1,1 +1,175 @@
-findstr /n /i /c:"PYTHONPATH" /c:"PYTHONHOME" /c:"python.exe" /c:"Fatal" /c:"Error" /c:"Exception" /c:"Traceback" "%TEMP%\spark-worker-debug.txt"
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>findstr /n /i /c:"PYTHONPATH" /c:"PYTHONHOME" /c:"python.exe" /c:"Fatal" /c:"Error" /c:"Exception" /c:"Traceback" "%TEMP%\spark-worker-debug.txt"
+131:# C:\Program Files\Python312\Lib\__pycache__\traceback.cpython-312.pyc matches C:\Program Files\Python312\Lib\traceback.py
+132:# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\traceback.cpython-312.pyc'
+146:import 'traceback' # <_frozen_importlib_external.SourceFileLoader object at 0x00000183469AF7A0>
+161:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\__init__.py
+162:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\__pycache__\\__init__.cpython-312.pyc'
+163:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__init__.py
+164:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\exceptions\\__pycache__\\__init__.cpython-312.pyc'
+165:import 'pyspark.errors.exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018346A3C170>
+166:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__pycache__\base.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\base.py
+167:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\exceptions\\__pycache__\\base.cpython-312.pyc'
+168:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__pycache__\tblib.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\tblib.py
+169:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\exceptions\\__pycache__\\tblib.cpython-312.pyc'
+170:import 'pyspark.errors.exceptions.tblib' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018346A3CE90>
+171:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\__pycache__\utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\utils.py
+172:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\__pycache__\\utils.cpython-312.pyc'
+191:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\__pycache__\error_classes.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\error_classes.py
+192:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\__pycache__\\error_classes.cpython-312.pyc'
+295:import 'pyspark.errors.error_classes' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018346C74CE0>
+296:import 'pyspark.errors.utils' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018346C550A0>
+318:import 'pyspark.errors.exceptions.base' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018346A3C4A0>
+319:import 'pyspark.errors' # <_frozen_importlib_external.SourceFileLoader object at 0x00000183469F7A70>
+401:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\exceptions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\exceptions.py
+402:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\exceptions.cpython-312.pyc'
+403:import 'numpy.exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018347380770>
+404:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_exceptions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_exceptions.py
+405:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_exceptions.cpython-312.pyc'
+406:import 'numpy._core._exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018347380950>
+665:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\traceback_utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\traceback_utils.py
+666:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\traceback_utils.cpython-312.pyc'
+667:import 'pyspark.traceback_utils' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018356E5DF10>
+697:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pydoc.cpython-312.pyc': PermissionError(13, 'Permission denied')
+744:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\cProfile.cpython-312.pyc': PermissionError(13, 'Permission denied')
+747:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\profile.cpython-312.pyc': PermissionError(13, 'Permission denied')
+751:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pstats.cpython-312.pyc': PermissionError(13, 'Permission denied')
+782:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__pycache__\captured.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\captured.py
+783:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\exceptions\\__pycache__\\captured.cpython-312.pyc'
+784:import 'pyspark.errors.exceptions.captured' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018357777440>
+789:# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\__init__.cpython-312.pyc': PermissionError(13, 'Permission denied')
+791:# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\_tzpath.cpython-312.pyc': PermissionError(13, 'Permission denied')
+794:# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\_common.cpython-312.pyc': PermissionError(13, 'Permission denied')
+931:26/12/07 10:33:23 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://cwiki.apache.org/confluence/display/HADOOP2/WindowsProblems
+938:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\__init__.cpython-312.pyc': PermissionError(13, 'Permission denied')
+940:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\result.cpython-312.pyc': PermissionError(13, 'Permission denied')
+942:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\util.cpython-312.pyc': PermissionError(13, 'Permission denied')
+946:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\case.cpython-312.pyc': PermissionError(13, 'Permission denied')
+948:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\difflib.cpython-312.pyc': PermissionError(13, 'Permission denied')
+955:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\suite.cpython-312.pyc': PermissionError(13, 'Permission denied')
+958:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\loader.cpython-312.pyc': PermissionError(13, 'Permission denied')
+961:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\main.cpython-312.pyc': PermissionError(13, 'Permission denied')
+969:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\runner.cpython-312.pyc': PermissionError(13, 'Permission denied')
+971:# could not create 'C:\\Program Files\\Python312\\Lib\\unittest\\__pycache__\\signals.cpython-312.pyc': PermissionError(13, 'Permission denied')
+1028:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pandas\util\__pycache__\_exceptions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pandas\util\_exceptions.py
+1029:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pandas\\util\\__pycache__\\_exceptions.cpython-312.pyc'
+1030:import 'pandas.util._exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018358075130>
+1042:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pandas\errors\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pandas\errors\__init__.py
+1043:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pandas\\errors\\__pycache__\\__init__.cpython-312.pyc'
+1081:# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\_zoneinfo.cpython-312.pyc': PermissionError(13, 'Permission denied')
+1129:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\_strptime.cpython-312.pyc': PermissionError(13, 'Permission denied')
+1191:import 'pandas.errors' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018358077170>
+1458:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\secrets.cpython-312.pyc': PermissionError(13, 'Permission denied')
+1656:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pandas\errors\__pycache__\cow.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pandas\errors\cow.py
+1657:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pandas\\errors\\__pycache__\\cow.cpython-312.pyc'
+1658:import 'pandas.errors.cow' # <_frozen_importlib_external.SourceFileLoader object at 0x00000183599AE900>
+1902:# could not create 'C:\\Program Files\\Python312\\Lib\\concurrent\\futures\\__pycache__\\thread.cpython-312.pyc': PermissionError(13, 'Permission denied')
+2188:# C:\Program Files\Python312\Lib\__pycache__\traceback.cpython-312.pyc matches C:\Program Files\Python312\Lib\traceback.py
+2189:# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\traceback.cpython-312.pyc'
+2203:import 'traceback' # <_frozen_importlib_external.SourceFileLoader object at 0x000001F11609DAF0>
+2222:import 'pyspark.errors.exceptions' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\errors\">
+2227:import 'pyspark.errors.exceptions.tblib' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\errors\exceptions\">
+2343:import 'pyspark.errors.error_classes' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\errors\">
+2344:import 'pyspark.errors.utils' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\errors\">
+2366:import 'pyspark.errors.exceptions.base' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\errors\exceptions\">
+2367:import 'pyspark.errors' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\">
+2449:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\exceptions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\exceptions.py
+2450:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\exceptions.cpython-312.pyc'
+2451:import 'numpy.exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001F11685B050>
+2452:# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_exceptions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_exceptions.py
+2453:# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_exceptions.cpython-312.pyc'
+2454:import 'numpy._core._exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001F11685B260>
+2715:import 'pyspark.traceback_utils' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\">
+2743:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pydoc.cpython-312.pyc': PermissionError(13, 'Permission denied')
+2790:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\cProfile.cpython-312.pyc': PermissionError(13, 'Permission denied')
+2793:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\profile.cpython-312.pyc': PermissionError(13, 'Permission denied')
+2797:# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pstats.cpython-312.pyc': PermissionError(13, 'Permission denied')
+2830:import 'pyspark.errors.exceptions.captured' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\errors\exceptions\">
+2835:# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\__init__.cpython-312.pyc': PermissionError(13, 'Permission denied')
+2837:# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\_tzpath.cpython-312.pyc': PermissionError(13, 'Permission denied')
+2840:# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\_common.cpython-312.pyc': PermissionError(13, 'Permission denied')
+3020:# clear sys.last_traceback
+3109:# cleanup[2] removing traceback
+3116:# cleanup[2] removing pyspark.errors.exceptions
+3117:# cleanup[2] removing pyspark.errors.exceptions.tblib
+3162:# cleanup[2] removing pyspark.errors.error_classes
+3163:# cleanup[2] removing pyspark.errors.utils
+3173:# cleanup[2] removing pyspark.errors.exceptions.base
+3174:# cleanup[2] removing pyspark.errors
+3201:# cleanup[2] removing numpy.exceptions
+3202:# cleanup[2] removing numpy._core._exceptions
+3297:# cleanup[2] removing pyspark.traceback_utils
+3350:# cleanup[2] removing pyspark.errors.exceptions.captured
+3423:# destroy pyspark.errors
+3424:# destroy pyspark.errors.exceptions
+3425:# destroy pyspark.errors.error_classes
+3426:# destroy pyspark.errors.utils
+3440:# destroy pyspark.traceback_utils
+3502:# cleanup[3] wiping pyspark.errors.exceptions.captured
+3541:# destroy numpy.exceptions
+3606:# cleanup[3] wiping numpy._core._exceptions
+3627:# cleanup[3] wiping pyspark.errors.exceptions.base
+3685:# cleanup[3] wiping pyspark.errors.exceptions.tblib
+3692:# cleanup[3] wiping traceback
+3783:# destroy numpy._core._exceptions
+3902:# destroy pyspark.errors.exceptions.tblib
+3903:# destroy pyspark.errors.exceptions.base
+3904:# destroy pyspark.errors.exceptions.captured
+3921:# destroy traceback
+3928:26/12/07 10:33:35 ERROR Executor: Exception in task 0.0 in stage 0.0 (TID 0)
+3929:org.apache.spark.SparkException: Python worker exited unexpectedly (crashed). Consider setting 'spark.sql.execution.pyspark.udf.faulthandler.enabled' or'spark.python.worker.faulthandler.enabled' configuration to 'true' for the better Python traceback.
+3949:   at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+3950:   at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+3956:Caused by: java.io.EOFException
+3971:26/12/07 10:33:35 WARN TaskSetManager: Lost task 0.0 in stage 0.0 (TID 0) (127.0.0.1 executor driver): org.apache.spark.SparkException: Python worker exited unexpectedly (crashed). Consider setting 'spark.sql.execution.pyspark.udf.faulthandler.enabled' or'spark.python.worker.faulthandler.enabled' configuration to 'true' for the better Python traceback.
+3991:   at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+3992:   at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+3998:Caused by: java.io.EOFException
+4003:26/12/07 10:33:35 ERROR TaskSetManager: Task 0 in stage 0.0 failed 1 times; aborting job
+4004:Traceback (most recent call last):
+4012:  File "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 263, in deco
+4016:    raise Py4JJavaError(
+4017:py4j.protocol.Py4JJavaError: An error occurred while calling z:org.apache.spark.api.python.PythonRDD.collectAndServe.
+4018:: org.apache.spark.SparkException: Job aborted due to stage failure: Task 0 in stage 0.0 failed 1 times, most recent failure: Lost task 0.0 in stage 0.0 (TID 0) (127.0.0.1 executor driver): org.apache.spark.SparkException: Python worker exited unexpectedly (crashed). Consider setting 'spark.sql.execution.pyspark.udf.faulthandler.enabled' or'spark.python.worker.faulthandler.enabled' configuration to 'true' for the better Python traceback.
+4038:   at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+4039:   at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+4045:Caused by: java.io.EOFException
+4089:Caused by: org.apache.spark.SparkException: Python worker exited unexpectedly (crashed). Consider setting 'spark.sql.execution.pyspark.udf.faulthandler.enabled' or'spark.python.worker.faulthandler.enabled' configuration to 'true' for the better Python traceback.
+4109:   at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+4110:   at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+4116:Caused by: java.io.EOFException
+4133:# clear sys.last_traceback
+4213:# cleanup[2] removing traceback
+4220:# cleanup[2] removing pyspark.errors.exceptions
+4221:# cleanup[2] removing pyspark.errors.exceptions.tblib
+4273:# cleanup[2] removing pyspark.errors.error_classes
+4274:# cleanup[2] removing pyspark.errors.utils
+4284:# cleanup[2] removing pyspark.errors.exceptions.base
+4285:# cleanup[2] removing pyspark.errors
+4312:# cleanup[2] removing numpy.exceptions
+4313:# cleanup[2] removing numpy._core._exceptions
+4408:# cleanup[2] removing pyspark.traceback_utils
+4460:# cleanup[2] removing pyspark.errors.exceptions.captured
+4544:# cleanup[2] removing pandas.util._exceptions
+4605:# cleanup[2] removing pandas.errors
+4762:# cleanup[2] removing pandas.errors.cow
+5043:# destroy pandas.errors
+5135:# cleanup[3] wiping pandas.errors.cow
+5247:# cleanup[3] wiping pandas.util._exceptions
+5277:# destroy pyspark.errors
+5278:# destroy pyspark.errors.exceptions
+5279:# destroy pyspark.errors.error_classes
+5280:# destroy pyspark.errors.utils
+5294:# destroy pyspark.traceback_utils
+5358:# cleanup[3] wiping pyspark.errors.exceptions.captured
+5398:# destroy numpy.exceptions
+5464:# cleanup[3] wiping numpy._core._exceptions
+5487:# cleanup[3] wiping pyspark.errors.exceptions.base
+5556:# cleanup[3] wiping pyspark.errors.exceptions.tblib
+5563:# cleanup[3] wiping traceback
+5633:# destroy pandas.util._exceptions
+5686:# destroy numpy._core._exceptions
+5782:# destroy pyspark.errors.exceptions.tblib
+5783:# destroy pyspark.errors.exceptions.base
+5784:# destroy pyspark.errors.exceptions.captured
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>
