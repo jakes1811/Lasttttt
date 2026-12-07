@@ -4,3 +4,8 @@ set "PYSPARK_PYTHON=%GOLD_PY%"
 set "PYSPARK_DRIVER_PYTHON=%GOLD_PY%"
 set "PATH=%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Scripts;%PATH%"
 set "SPARK_LOCAL_IP=127.0.0.1"
+
+
+"%GOLD_PY%" -c "from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[2]').appName('WorkerTest').getOrCreate(); print('SPARK VERSION:',s.version); print('WORKER RESULT:',s.sparkContext.parallelize([1,2,3]).map(lambda x:x*2).collect()); s.stop()"
+
+"%GOLD_PY%" -c "import os,sys; print('Driver:',sys.executable); print('Worker:',os.environ.get('PYSPARK_PYTHON'))"
