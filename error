@@ -1,1 +1,4 @@
-"%GOLD_PY%" -c "import subprocess,sys; code='import sys,pyspark,pyspark.worker; print(\"CHILD_OK\",sys.executable,pyspark.__version__)'; p=subprocess.run([sys.executable,'-c',code],capture_output=True,text=True); print('CHILD EXIT CODE:',p.returncode); print('CHILD STDOUT:',p.stdout); print('CHILD STDERR:',p.stderr)"
+set "SPARK_LOCAL_IP=127.0.0.1"
+set "PYSPARK_PYTHON=%GOLD_PY%"
+set "PYSPARK_DRIVER_PYTHON=%GOLD_PY%"
+"%GOLD_PY%" -c "from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[1]').appName('LocalWorkerTest').config('spark.driver.host','127.0.0.1').config('spark.driver.bindAddress','127.0.0.1').config('spark.python.worker.reuse','false').getOrCreate(); print('PYTHON EXEC:',s.sparkContext.pythonExec); print('RESULT:',s.sparkContext.parallelize([10,20],1).map(lambda x:x+1).collect()); s.stop()"
