@@ -1,1 +1,145 @@
-findstr /n /i /c:"pyspark.worker" /c:"worker.py" /c:"PYTHON_WORKER" /c:"socket" "%TEMP%\spark-worker-debug.txt"
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>powershell -NoProfile -Command "$p=Get-Content \"$env:TEMP\spark-worker-debug.txt\"; $i=($p | Select-String 'ERROR Executor').LineNumber[0]; $p[([Math]::Max(0,$i-100))..($i+5)]"
+# destroy numpy.lib._scimath_impl
+# destroy numpy.lib.scimath
+# destroy numpy.lib.stride_tricks
+# destroy ast
+# destroy numpy._core.numeric
+# destroy re._parser
+# destroy _tokenize
+# destroy bisect
+# destroy calendar
+# destroy ctypes
+# destroy pyspark.sql.utils
+# destroy filecmp
+# destroy importlib.resources.abc
+# destroy importlib.resources._common
+# destroy string
+# destroy selectors
+# destroy cProfile
+# destroy pstats
+# destroy linecache
+# destroy copy
+# destroy faulthandler
+# destroy collections
+# destroy pyspark.cloudpickle
+# destroy gc
+# destroy random
+# destroy heapq
+# destroy array
+# destroy ntpath
+# destroy atexit
+# destroy shlex
+# destroy tempfile
+# destroy shutil
+# destroy signal
+# destroy pyspark.accumulators
+# destroy _random
+# destroy zlib
+# destroy encodings
+# destroy _locale
+# destroy json.scanner
+# destroy _json
+# destroy queue
+# destroy pyspark
+# destroy _compression
+# destroy posixpath
+# destroy zipfile
+# destroy contextlib
+# destroy pathlib
+# destroy zipfile._path.glob
+# destroy _frozen_importlib_external
+# destroy _imp
+# destroy _warnings
+# destroy _sha2
+# destroy _winapi
+# destroy base64
+# destroy decimal
+# destroy select
+# destroy subprocess
+# destroy _bz2
+# destroy _lzma
+# destroy _lsprof
+# destroy marshal
+# destroy _collections_abc
+# destroy abc
+# destroy copyreg
+# destroy dataclasses
+# destroy dis
+# destroy itertools
+# destroy opcode
+# destroy pickle
+# destroy struct
+# destroy threading
+# destroy typing
+# destroy _pickle
+# destroy pyspark.errors.exceptions.tblib
+# destroy pyspark.errors.exceptions.base
+# destroy pyspark.errors.exceptions.captured
+# destroy _zoneinfo
+# destroy _io
+# destroy zoneinfo._common
+# destroy _weakref
+# destroy _queue
+# destroy __future__
+# destroy importlib
+# destroy inspect
+# destroy io
+# destroy pkgutil
+# destroy platform
+# destroy re
+# destroy tokenize
+# destroy urllib
+# destroy logging
+# destroy time
+# destroy traceback
+# destroy weakref
+# destroy py4j.protocol
+# destroy socket
+# destroy uuid
+# destroy datetime
+# destroy json
+26/12/07 10:33:35 ERROR Executor: Exception in task 0.0 in stage 0.0 (TID 0)
+org.apache.spark.SparkException: Python worker exited unexpectedly (crashed). Consider setting 'spark.sql.execution.pyspark.udf.faulthandler.enabled' or'spark.python.worker.faulthandler.enabled' configuration to 'true' for the better Python traceback.
+        at org.apache.spark.api.python.BasePythonRunner$ReaderIterator$$anonfun$1.applyOrElse(PythonRunner.scala:678)
+        at org.apache.spark.api.python.BasePythonRunner$ReaderIterator$$anonfun$1.applyOrElse(PythonRunner.scala:663)
+        at scala.runtime.AbstractPartialFunction.apply(AbstractPartialFunction.scala:35)
+        at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:1034)
+        at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:1014)
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>findstr /n /i /c:"pyspark.worker" /c:"worker.py" /c:"PYTHON_WORKER" /c:"socket" "%TEMP%\spark-worker-debug.txt"
+147:# C:\Program Files\Python312\Lib\__pycache__\socket.cpython-312.pyc matches C:\Program Files\Python312\Lib\socket.py
+148:# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\socket.cpython-312.pyc'
+149:# extension module '_socket' loaded from 'C:\\Program Files\\Python312\\DLLs\\_socket.pyd'
+150:# extension module '_socket' executed from 'C:\\Program Files\\Python312\\DLLs\\_socket.pyd'
+151:import '_socket' # <_frozen_importlib_external.ExtensionFileLoader object at 0x0000018346A10800>
+160:import 'socket' # <_frozen_importlib_external.SourceFileLoader object at 0x00000183469F6DE0>
+734:# C:\Program Files\Python312\Lib\__pycache__\socketserver.cpython-312.pyc matches C:\Program Files\Python312\Lib\socketserver.py
+735:# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\socketserver.cpython-312.pyc'
+736:import 'socketserver' # <_frozen_importlib_external.SourceFileLoader object at 0x0000018356EEEDE0>
+2204:# C:\Program Files\Python312\Lib\__pycache__\socket.cpython-312.pyc matches C:\Program Files\Python312\Lib\socket.py
+2205:# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\socket.cpython-312.pyc'
+2206:# extension module '_socket' loaded from 'C:\\Program Files\\Python312\\DLLs\\_socket.pyd'
+2207:# extension module '_socket' executed from 'C:\\Program Files\\Python312\\DLLs\\_socket.pyd'
+2208:import '_socket' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001F1160C6C30>
+2217:import 'socket' # <_frozen_importlib_external.SourceFileLoader object at 0x000001F1160C5280>
+2780:# C:\Program Files\Python312\Lib\__pycache__\socketserver.cpython-312.pyc matches C:\Program Files\Python312\Lib\socketserver.py
+2781:# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\socketserver.cpython-312.pyc'
+2782:import 'socketserver' # <_frozen_importlib_external.SourceFileLoader object at 0x000001F118BBDDF0>
+2983:import 'pyspark.worker_util' # <zipimporter object "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip\pyspark\">
+3110:# cleanup[2] removing _socket
+3115:# cleanup[2] removing socket
+3332:# cleanup[2] removing socketserver
+3404:# cleanup[2] removing pyspark.worker_util
+3416:# cleanup[3] wiping pyspark.worker_util
+3497:# destroy pyspark.worker_util
+3510:# destroy socketserver
+3686:# cleanup[3] wiping socket
+3691:# cleanup[3] wiping _socket
+3777:# destroy _socket
+3924:# destroy socket
+4214:# cleanup[2] removing _socket
+4219:# cleanup[2] removing socket
+4442:# cleanup[2] removing socketserver
+5366:# destroy socketserver
+5557:# cleanup[3] wiping socket
+5562:# cleanup[3] wiping _socket
