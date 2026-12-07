@@ -1,1 +1,1 @@
-"%GOLD_PY%" -c "import os; root=r'%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark'; print('PYSPARK FOLDER:',os.path.isdir(root)); print('WORKER FILES:'); [print(os.path.join(d,f)) for d,ds,fs in os.walk(root) for f in fs if f.lower() in ('worker.py','pyspark.zip')]"
+"%GOLD_PY%" -c "import sys; sys.path.insert(0,r'%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip'); import pyspark.worker; print('WORKER IMPORT OK'); print('WORKER MODULE:',pyspark.worker.__file__)"
