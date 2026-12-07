@@ -1,1 +1,1 @@
-"%GOLD_PY%" -c "import sys; sys.path.insert(0,r'%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip'); import pyspark.worker; print('WORKER IMPORT OK'); print('WORKER MODULE:',pyspark.worker.__file__)"
+"%GOLD_PY%" -c "import sys; sys.path.insert(0,r'%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip'); from pyspark.worker import main; print('WORKER MAIN:',main); print('WORKER STARTUP IMPORT OK')"
