@@ -1,1 +1,1847 @@
-"%GOLD_PY%" -c "import pyspark,os; p=os.path.join(os.path.dirname(pyspark.__file__),'worker.py'); print('WORKER FILE:',p); print('EXISTS:',os.path.isfile(p)); print('SIZE:',os.path.getsize(p) if os.path.isfile(p) else 'missing')"
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>"%GOLD_PY%" -c "import pyspark,os; p=os.path.join(os.path.dirname(pyspark.__file__),'worker.py'); print('WORKER FILE:',p); print('EXISTS:',os.path.isfile(p)); print('SIZE:',os.path.getsize(p) if os.path.isfile(p) else 'missing')"
+import _frozen_importlib # frozen
+import _imp # builtin
+import '_thread' # <class '_frozen_importlib.BuiltinImporter'>
+import '_warnings' # <class '_frozen_importlib.BuiltinImporter'>
+import '_weakref' # <class '_frozen_importlib.BuiltinImporter'>
+import 'winreg' # <class '_frozen_importlib.BuiltinImporter'>
+import '_io' # <class '_frozen_importlib.BuiltinImporter'>
+import 'marshal' # <class '_frozen_importlib.BuiltinImporter'>
+import 'nt' # <class '_frozen_importlib.BuiltinImporter'>
+import '_frozen_importlib_external' # <class '_frozen_importlib.FrozenImporter'>
+# installing zipimport hook
+import 'time' # <class '_frozen_importlib.BuiltinImporter'>
+import 'zipimport' # <class '_frozen_importlib.FrozenImporter'>
+# installed zipimport hook
+import 'faulthandler' # <class '_frozen_importlib.BuiltinImporter'>
+# C:\Program Files\Python312\Lib\encodings\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\encodings\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\encodings\\__pycache__\\__init__.cpython-312.pyc'
+import '_codecs' # <class '_frozen_importlib.BuiltinImporter'>
+import 'codecs' # <class '_frozen_importlib.FrozenImporter'>
+# C:\Program Files\Python312\Lib\encodings\__pycache__\aliases.cpython-312.pyc matches C:\Program Files\Python312\Lib\encodings\aliases.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\encodings\\__pycache__\\aliases.cpython-312.pyc'
+import 'encodings.aliases' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBEEA8B00>
+import 'encodings' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBEE7AF90>
+# C:\Program Files\Python312\Lib\encodings\__pycache__\utf_8.cpython-312.pyc matches C:\Program Files\Python312\Lib\encodings\utf_8.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\encodings\\__pycache__\\utf_8.cpython-312.pyc'
+import 'encodings.utf_8' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBEEAB350>
+# C:\Program Files\Python312\Lib\encodings\__pycache__\cp1252.cpython-312.pyc matches C:\Program Files\Python312\Lib\encodings\cp1252.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\encodings\\__pycache__\\cp1252.cpython-312.pyc'
+import 'encodings.cp1252' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBEEAB530>
+import '_signal' # <class '_frozen_importlib.BuiltinImporter'>
+import '_abc' # <class '_frozen_importlib.BuiltinImporter'>
+import 'abc' # <class '_frozen_importlib.FrozenImporter'>
+import 'io' # <class '_frozen_importlib.FrozenImporter'>
+import '_stat' # <class '_frozen_importlib.BuiltinImporter'>
+import 'stat' # <class '_frozen_importlib.FrozenImporter'>
+import '_collections_abc' # <class '_frozen_importlib.FrozenImporter'>
+import 'genericpath' # <class '_frozen_importlib.FrozenImporter'>
+import '_winapi' # <class '_frozen_importlib.BuiltinImporter'>
+import 'ntpath' # <class '_frozen_importlib.FrozenImporter'>
+import 'os' # <class '_frozen_importlib.FrozenImporter'>
+import '_sitebuiltins' # <class '_frozen_importlib.FrozenImporter'>
+Processing global site-packages
+Adding directory: 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv'
+Adding directory: 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages'
+Processing user site-packages
+Processing global site-packages
+Adding directory: 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv'
+Adding directory: 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages'
+import 'site' # <class '_frozen_importlib.FrozenImporter'>
+Python 3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\functools.cpython-312.pyc matches C:\Program Files\Python312\Lib\functools.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\functools.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\collections\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\collections\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\collections\\__pycache__\\__init__.cpython-312.pyc'
+import 'itertools' # <class '_frozen_importlib.BuiltinImporter'>
+# C:\Program Files\Python312\Lib\__pycache__\keyword.cpython-312.pyc matches C:\Program Files\Python312\Lib\keyword.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\keyword.cpython-312.pyc'
+import 'keyword' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF259820>
+# C:\Program Files\Python312\Lib\__pycache__\operator.cpython-312.pyc matches C:\Program Files\Python312\Lib\operator.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\operator.cpython-312.pyc'
+import '_operator' # <class '_frozen_importlib.BuiltinImporter'>
+import 'operator' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF259E80>
+# C:\Program Files\Python312\Lib\__pycache__\reprlib.cpython-312.pyc matches C:\Program Files\Python312\Lib\reprlib.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\reprlib.cpython-312.pyc'
+import 'reprlib' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF25A870>
+import '_collections' # <class '_frozen_importlib.BuiltinImporter'>
+import 'collections' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF24D1C0>
+# C:\Program Files\Python312\Lib\__pycache__\types.cpython-312.pyc matches C:\Program Files\Python312\Lib\types.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\types.cpython-312.pyc'
+import 'types' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF24D790>
+import '_functools' # <class '_frozen_importlib.BuiltinImporter'>
+import 'functools' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF21AFF0>
+# C:\Program Files\Python312\Lib\__pycache__\typing.cpython-312.pyc matches C:\Program Files\Python312\Lib\typing.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\typing.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\collections\__pycache__\abc.cpython-312.pyc matches C:\Program Files\Python312\Lib\collections\abc.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\collections\\__pycache__\\abc.cpython-312.pyc'
+import 'collections.abc' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2B4980>
+# C:\Program Files\Python312\Lib\__pycache__\copyreg.cpython-312.pyc matches C:\Program Files\Python312\Lib\copyreg.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\copyreg.cpython-312.pyc'
+import 'copyreg' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2B4A70>
+# C:\Program Files\Python312\Lib\__pycache__\contextlib.cpython-312.pyc matches C:\Program Files\Python312\Lib\contextlib.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\contextlib.cpython-312.pyc'
+import 'contextlib' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF21BAD0>
+# C:\Program Files\Python312\Lib\re\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\re\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\re\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\enum.cpython-312.pyc matches C:\Program Files\Python312\Lib\enum.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\enum.cpython-312.pyc'
+import 'enum' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2B7E30>
+# C:\Program Files\Python312\Lib\re\__pycache__\_compiler.cpython-312.pyc matches C:\Program Files\Python312\Lib\re\_compiler.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\re\\__pycache__\\_compiler.cpython-312.pyc'
+import '_sre' # <class '_frozen_importlib.BuiltinImporter'>
+# C:\Program Files\Python312\Lib\re\__pycache__\_parser.cpython-312.pyc matches C:\Program Files\Python312\Lib\re\_parser.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\re\\__pycache__\\_parser.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\re\__pycache__\_constants.cpython-312.pyc matches C:\Program Files\Python312\Lib\re\_constants.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\re\\__pycache__\\_constants.cpython-312.pyc'
+import 're._constants' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2EDD90>
+import 're._parser' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2EC9B0>
+# C:\Program Files\Python312\Lib\re\__pycache__\_casefix.cpython-312.pyc matches C:\Program Files\Python312\Lib\re\_casefix.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\re\\__pycache__\\_casefix.cpython-312.pyc'
+import 're._casefix' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2EE060>
+import 're._compiler' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2CB260>
+import 're' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2B7170>
+# C:\Program Files\Python312\Lib\__pycache__\warnings.cpython-312.pyc matches C:\Program Files\Python312\Lib\warnings.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\warnings.cpython-312.pyc'
+import 'warnings' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF2EEF30>
+import '_typing' # <class '_frozen_importlib.BuiltinImporter'>
+import 'typing' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF21B980>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\util.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\util.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\util.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\copy.cpython-312.pyc matches C:\Program Files\Python312\Lib\copy.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\copy.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\weakref.cpython-312.pyc matches C:\Program Files\Python312\Lib\weakref.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\weakref.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\_weakrefset.cpython-312.pyc matches C:\Program Files\Python312\Lib\_weakrefset.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\_weakrefset.cpython-312.pyc'
+import '_weakrefset' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF34CEF0>
+import 'weakref' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF31BA10>
+import 'copy' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF31B470>
+# C:\Program Files\Python312\Lib\__pycache__\platform.cpython-312.pyc matches C:\Program Files\Python312\Lib\platform.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\platform.cpython-312.pyc'
+# extension module '_wmi' loaded from 'C:\\Program Files\\Python312\\DLLs\\_wmi.pyd'
+# extension module '_wmi' executed from 'C:\\Program Files\\Python312\\DLLs\\_wmi.pyd'
+import '_wmi' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBBF36C290>
+import 'platform' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF34DD00>
+# C:\Program Files\Python312\Lib\__pycache__\threading.cpython-312.pyc matches C:\Program Files\Python312\Lib\threading.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\threading.cpython-312.pyc'
+import 'threading' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF36C6E0>
+# C:\Program Files\Python312\Lib\__pycache__\traceback.cpython-312.pyc matches C:\Program Files\Python312\Lib\traceback.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\traceback.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\linecache.cpython-312.pyc matches C:\Program Files\Python312\Lib\linecache.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\linecache.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\tokenize.cpython-312.pyc matches C:\Program Files\Python312\Lib\tokenize.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\tokenize.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\token.cpython-312.pyc matches C:\Program Files\Python312\Lib\token.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\token.cpython-312.pyc'
+import 'token' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3A2A20>
+import '_tokenize' # <class '_frozen_importlib.BuiltinImporter'>
+import 'tokenize' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3A1340>
+import 'linecache' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3A10A0>
+# C:\Program Files\Python312\Lib\__pycache__\textwrap.cpython-312.pyc matches C:\Program Files\Python312\Lib\textwrap.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\textwrap.cpython-312.pyc'
+import 'textwrap' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3A3C20>
+import 'traceback' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF36F500>
+# C:\Program Files\Python312\Lib\__pycache__\socket.cpython-312.pyc matches C:\Program Files\Python312\Lib\socket.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\socket.cpython-312.pyc'
+# extension module '_socket' loaded from 'C:\\Program Files\\Python312\\DLLs\\_socket.pyd'
+# extension module '_socket' executed from 'C:\\Program Files\\Python312\\DLLs\\_socket.pyd'
+import '_socket' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBBF3D4560>
+# C:\Program Files\Python312\Lib\__pycache__\selectors.cpython-312.pyc matches C:\Program Files\Python312\Lib\selectors.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\selectors.cpython-312.pyc'
+import 'math' # <class '_frozen_importlib.BuiltinImporter'>
+# extension module 'select' loaded from 'C:\\Program Files\\Python312\\DLLs\\select.pyd'
+# extension module 'select' executed from 'C:\\Program Files\\Python312\\DLLs\\select.pyd'
+import 'select' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBBF3D6930>
+import 'selectors' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3D4B30>
+import 'errno' # <class '_frozen_importlib.BuiltinImporter'>
+import 'socket' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3B6B40>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\exceptions\\__pycache__\\__init__.cpython-312.pyc'
+import 'pyspark.errors.exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3D7D70>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__pycache__\base.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\base.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\exceptions\\__pycache__\\base.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__pycache__\tblib.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\tblib.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\exceptions\\__pycache__\\tblib.cpython-312.pyc'
+import 'pyspark.errors.exceptions.tblib' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3FCAD0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\__pycache__\utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\utils.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\__pycache__\\utils.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\inspect.cpython-312.pyc matches C:\Program Files\Python312\Lib\inspect.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\inspect.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\ast.cpython-312.pyc matches C:\Program Files\Python312\Lib\ast.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\ast.cpython-312.pyc'
+import '_ast' # <class '_frozen_importlib.BuiltinImporter'>
+import 'ast' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF635C70>
+# C:\Program Files\Python312\Lib\__pycache__\dis.cpython-312.pyc matches C:\Program Files\Python312\Lib\dis.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\dis.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\opcode.cpython-312.pyc matches C:\Program Files\Python312\Lib\opcode.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\opcode.cpython-312.pyc'
+import '_opcode' # <class '_frozen_importlib.BuiltinImporter'>
+import 'opcode' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF689220>
+import 'dis' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF636AE0>
+# C:\Program Files\Python312\Lib\importlib\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\__pycache__\\__init__.cpython-312.pyc'
+import 'importlib' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF68B170>
+import 'importlib.machinery' # <class '_frozen_importlib.FrozenImporter'>
+import 'inspect' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF615640>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\__pycache__\error_classes.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\error_classes.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\__pycache__\\error_classes.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\json\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\json\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\json\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\json\__pycache__\decoder.cpython-312.pyc matches C:\Program Files\Python312\Lib\json\decoder.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\json\\__pycache__\\decoder.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\json\__pycache__\scanner.cpython-312.pyc matches C:\Program Files\Python312\Lib\json\scanner.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\json\\__pycache__\\scanner.cpython-312.pyc'
+import '_json' # <class '_frozen_importlib.BuiltinImporter'>
+import 'json.scanner' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF696C30>
+import 'json.decoder' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF696480>
+# C:\Program Files\Python312\Lib\json\__pycache__\encoder.cpython-312.pyc matches C:\Program Files\Python312\Lib\json\encoder.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\json\\__pycache__\\encoder.cpython-312.pyc'
+import 'json.encoder' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF696ED0>
+import 'json' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF258DD0>
+# C:\Program Files\Python312\Lib\importlib\resources\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\resources\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\resources\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\importlib\resources\__pycache__\_common.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\resources\_common.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\resources\\__pycache__\\_common.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\pathlib.cpython-312.pyc matches C:\Program Files\Python312\Lib\pathlib.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pathlib.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\fnmatch.cpython-312.pyc matches C:\Program Files\Python312\Lib\fnmatch.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\fnmatch.cpython-312.pyc'
+import 'posixpath' # <class '_frozen_importlib.FrozenImporter'>
+import 'fnmatch' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF6D3620>
+# C:\Program Files\Python312\Lib\urllib\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\urllib\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\urllib\\__pycache__\\__init__.cpython-312.pyc'
+import 'urllib' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF6D3D40>
+# C:\Program Files\Python312\Lib\urllib\__pycache__\parse.cpython-312.pyc matches C:\Program Files\Python312\Lib\urllib\parse.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\urllib\\__pycache__\\parse.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\ipaddress.cpython-312.pyc matches C:\Program Files\Python312\Lib\ipaddress.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\ipaddress.cpython-312.pyc'
+import 'ipaddress' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF6EA270>
+import 'urllib.parse' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF6D3E30>
+import 'pathlib' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF6D0740>
+# C:\Program Files\Python312\Lib\__pycache__\tempfile.cpython-312.pyc matches C:\Program Files\Python312\Lib\tempfile.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\tempfile.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\shutil.cpython-312.pyc matches C:\Program Files\Python312\Lib\shutil.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\shutil.cpython-312.pyc'
+import 'zlib' # <class '_frozen_importlib.BuiltinImporter'>
+# C:\Program Files\Python312\Lib\__pycache__\bz2.cpython-312.pyc matches C:\Program Files\Python312\Lib\bz2.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\bz2.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\_compression.cpython-312.pyc matches C:\Program Files\Python312\Lib\_compression.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\_compression.cpython-312.pyc'
+import '_compression' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF750CB0>
+# extension module '_bz2' loaded from 'C:\\Program Files\\Python312\\DLLs\\_bz2.pyd'
+# extension module '_bz2' executed from 'C:\\Program Files\\Python312\\DLLs\\_bz2.pyd'
+import '_bz2' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBBF7512E0>
+import 'bz2' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF750200>
+# C:\Program Files\Python312\Lib\__pycache__\lzma.cpython-312.pyc matches C:\Program Files\Python312\Lib\lzma.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\lzma.cpython-312.pyc'
+# extension module '_lzma' loaded from 'C:\\Program Files\\Python312\\DLLs\\_lzma.pyd'
+# extension module '_lzma' executed from 'C:\\Program Files\\Python312\\DLLs\\_lzma.pyd'
+import '_lzma' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBBF751D60>
+import 'lzma' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF751490>
+import 'shutil' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF725D90>
+# C:\Program Files\Python312\Lib\__pycache__\random.cpython-312.pyc matches C:\Program Files\Python312\Lib\random.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\random.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\bisect.cpython-312.pyc matches C:\Program Files\Python312\Lib\bisect.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\bisect.cpython-312.pyc'
+import '_bisect' # <class '_frozen_importlib.BuiltinImporter'>
+import 'bisect' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF753E30>
+import '_random' # <class '_frozen_importlib.BuiltinImporter'>
+import '_sha2' # <class '_frozen_importlib.BuiltinImporter'>
+import 'random' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7277D0>
+import 'tempfile' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF6D32F0>
+# C:\Program Files\Python312\Lib\importlib\resources\__pycache__\abc.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\resources\abc.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\resources\\__pycache__\\abc.cpython-312.pyc'
+import 'importlib.resources.abc' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF774440>
+# C:\Program Files\Python312\Lib\importlib\resources\__pycache__\_adapters.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\resources\_adapters.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\resources\\__pycache__\\_adapters.cpython-312.pyc'
+import 'importlib.resources._adapters' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF774FB0>
+import 'importlib.resources._common' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF697E60>
+# C:\Program Files\Python312\Lib\importlib\resources\__pycache__\_legacy.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\resources\_legacy.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\resources\\__pycache__\\_legacy.cpython-312.pyc'
+import 'importlib.resources._legacy' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF776210>
+import 'importlib.resources' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF697BC0>
+# C:\Program Files\Python312\Lib\importlib\__pycache__\readers.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\readers.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\__pycache__\\readers.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\importlib\resources\__pycache__\readers.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\resources\readers.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\resources\\__pycache__\\readers.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\zipfile\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\zipfile\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\zipfile\\__pycache__\\__init__.cpython-312.pyc'
+import 'binascii' # <class '_frozen_importlib.BuiltinImporter'>
+# C:\Program Files\Python312\Lib\importlib\__pycache__\_abc.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\_abc.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\__pycache__\\_abc.cpython-312.pyc'
+import 'importlib._abc' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF796CC0>
+import 'importlib.util' # <class '_frozen_importlib.FrozenImporter'>
+# C:\Program Files\Python312\Lib\__pycache__\struct.cpython-312.pyc matches C:\Program Files\Python312\Lib\struct.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\struct.cpython-312.pyc'
+import '_struct' # <class '_frozen_importlib.BuiltinImporter'>
+import 'struct' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF796E10>
+# C:\Program Files\Python312\Lib\zipfile\_path\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\zipfile\_path\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\zipfile\\_path\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\zipfile\_path\__pycache__\glob.cpython-312.pyc matches C:\Program Files\Python312\Lib\zipfile\_path\glob.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\zipfile\\_path\\__pycache__\\glob.cpython-312.pyc'
+import 'zipfile._path.glob' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7C46B0>
+import 'zipfile._path' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7976B0>
+import 'zipfile' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF777620>
+# C:\Program Files\Python312\Lib\importlib\resources\__pycache__\_itertools.cpython-312.pyc matches C:\Program Files\Python312\Lib\importlib\resources\_itertools.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\importlib\\resources\\__pycache__\\_itertools.cpython-312.pyc'
+import 'importlib.resources._itertools' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF797A10>
+import 'importlib.resources.readers' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF776AE0>
+import 'importlib.readers' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7769C0>
+import 'pyspark.errors.error_classes' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF6348F0>
+import 'pyspark.errors.utils' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF614CE0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\logger\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\logger\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\logger\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\logger\__pycache__\logger.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\logger\logger.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\logger\\__pycache__\\logger.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\logging\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\logging\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\logging\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\string.cpython-312.pyc matches C:\Program Files\Python312\Lib\string.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\string.cpython-312.pyc'
+import '_string' # <class '_frozen_importlib.BuiltinImporter'>
+import 'string' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF820DA0>
+import 'atexit' # <class '_frozen_importlib.BuiltinImporter'>
+import 'logging' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7C5730>
+import 'pyspark.logger.logger' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7C4F50>
+import 'pyspark.logger' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7C4E00>
+# C:\Program Files\Python312\Lib\__pycache__\pickle.cpython-312.pyc matches C:\Program Files\Python312\Lib\pickle.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pickle.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\_compat_pickle.cpython-312.pyc matches C:\Program Files\Python312\Lib\_compat_pickle.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\_compat_pickle.cpython-312.pyc'
+import '_compat_pickle' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF83DCA0>
+import '_pickle' # <class '_frozen_importlib.BuiltinImporter'>
+import 'pickle' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7C4F80>
+import 'pyspark.errors.exceptions.base' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3D7F20>
+import 'pyspark.errors' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3B77D0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\serializers.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\serializers.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\serializers.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\cloudpickle\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\cloudpickle\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\cloudpickle\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\cloudpickle\__pycache__\cloudpickle.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\cloudpickle\cloudpickle.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\cloudpickle\\__pycache__\\cloudpickle.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\dataclasses.cpython-312.pyc matches C:\Program Files\Python312\Lib\dataclasses.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\dataclasses.cpython-312.pyc'
+import 'dataclasses' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF875F10>
+# C:\Program Files\Python312\Lib\__pycache__\uuid.cpython-312.pyc matches C:\Program Files\Python312\Lib\uuid.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\uuid.cpython-312.pyc'
+# extension module '_uuid' loaded from 'C:\\Program Files\\Python312\\DLLs\\_uuid.pyd'
+# extension module '_uuid' executed from 'C:\\Program Files\\Python312\\DLLs\\_uuid.pyd'
+import '_uuid' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBBF891D00>
+import 'uuid' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF877DA0>
+import 'pyspark.cloudpickle.cloudpickle' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF8744A0>
+import 'pyspark.cloudpickle' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF874230>
+import 'pyspark.serializers' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF753DA0>
+import 'pyspark.util' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF277D10>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\core\\__pycache__\\__init__.cpython-312.pyc'
+import 'pyspark.core' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF892090>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\__pycache__\rdd.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\rdd.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\core\\__pycache__\\rdd.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\shlex.cpython-312.pyc matches C:\Program Files\Python312\Lib\shlex.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\shlex.cpython-312.pyc'
+import 'shlex' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF893950>
+# C:\Program Files\Python312\Lib\__pycache__\heapq.cpython-312.pyc matches C:\Program Files\Python312\Lib\heapq.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\heapq.cpython-312.pyc'
+import '_heapq' # <class '_frozen_importlib.BuiltinImporter'>
+import 'heapq' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF8E0A70>
+# C:\Program Files\Python312\Lib\__pycache__\subprocess.cpython-312.pyc matches C:\Program Files\Python312\Lib\subprocess.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\subprocess.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\locale.cpython-312.pyc matches C:\Program Files\Python312\Lib\locale.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\locale.cpython-312.pyc'
+import '_locale' # <class '_frozen_importlib.BuiltinImporter'>
+import 'locale' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF8E2CF0>
+# C:\Program Files\Python312\Lib\__pycache__\signal.cpython-312.pyc matches C:\Program Files\Python312\Lib\signal.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\signal.cpython-312.pyc'
+import 'signal' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF90BFB0>
+import 'msvcrt' # <class '_frozen_importlib.BuiltinImporter'>
+import 'subprocess' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF8E0F50>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\join.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\join.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\join.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\resultiterable.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resultiterable.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\resultiterable.cpython-312.pyc'
+import 'pyspark.resultiterable' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD110A0>
+import 'pyspark.join' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF8E27E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\statcounter.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\statcounter.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\statcounter.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\version.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\version.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\version.cpython-312.pyc'
+import 'numpy.version' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2CB30>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\_expired_attrs_2_0.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_expired_attrs_2_0.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\_expired_attrs_2_0.cpython-312.pyc'
+import 'numpy._expired_attrs_2_0' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2CB90>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\_globals.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_globals.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\_globals.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_utils\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_utils\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_utils\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_utils\__pycache__\_conversions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_utils\_conversions.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_utils\\__pycache__\\_conversions.cpython-312.pyc'
+import 'numpy._utils._conversions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2D670>
+import 'numpy._utils' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2D340>
+import 'numpy._globals' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2CEF0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\_distributor_init.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_distributor_init.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\_distributor_init.cpython-312.pyc'
+import 'numpy._distributor_init' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2D730>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\__config__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__config__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\__config__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\multiarray.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\multiarray.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\multiarray.cpython-312.pyc'
+# extension module 'numpy._core._multiarray_umath' loaded from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp312-win_amd64.pyd'
+# C:\Program Files\Python312\Lib\__pycache__\datetime.cpython-312.pyc matches C:\Program Files\Python312\Lib\datetime.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\datetime.cpython-312.pyc'
+import '_datetime' # <class '_frozen_importlib.BuiltinImporter'>
+import 'datetime' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2FAD0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\exceptions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\exceptions.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\exceptions.cpython-312.pyc'
+import 'numpy.exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD44440>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_exceptions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_exceptions.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_exceptions.cpython-312.pyc'
+import 'numpy._core._exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD446B0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\printoptions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\printoptions.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\printoptions.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\contextvars.cpython-312.pyc matches C:\Program Files\Python312\Lib\contextvars.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\contextvars.cpython-312.pyc'
+import '_contextvars' # <class '_frozen_importlib.BuiltinImporter'>
+import 'contextvars' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD45670>
+import 'numpy._core.printoptions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD45460>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\dtypes.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\dtypes.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\dtypes.cpython-312.pyc'
+import 'numpy.dtypes' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD47200>
+# extension module 'numpy._core._multiarray_umath' executed from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp312-win_amd64.pyd'
+import 'numpy._core._multiarray_umath' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBBFD2F410>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\overrides.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\overrides.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\overrides.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_utils\__pycache__\_inspect.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_utils\_inspect.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_utils\\__pycache__\\_inspect.cpython-312.pyc'
+import 'numpy._utils._inspect' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE33C80>
+import 'numpy._core.overrides' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE338C0>
+import 'numpy._core.multiarray' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2E840>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\umath.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\umath.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\umath.cpython-312.pyc'
+import 'numpy._core.umath' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF891F70>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\numerictypes.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\numerictypes.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\numerictypes.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\numbers.cpython-312.pyc matches C:\Program Files\Python312\Lib\numbers.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\numbers.cpython-312.pyc'
+import 'numbers' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE55730>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_string_helpers.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_string_helpers.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_string_helpers.cpython-312.pyc'
+import 'numpy._core._string_helpers' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE55FD0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_type_aliases.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_type_aliases.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_type_aliases.cpython-312.pyc'
+import 'numpy._core._type_aliases' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE567B0>
+import 'numpy._core.numerictypes' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF7500E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\einsumfunc.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\einsumfunc.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\einsumfunc.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\numeric.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\numeric.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\numeric.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\shape_base.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\shape_base.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\shape_base.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\fromnumeric.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\fromnumeric.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\fromnumeric.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_methods.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_methods.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_methods.cpython-312.pyc'
+import 'numpy._core._methods' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE83F50>
+import 'numpy._core.fromnumeric' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE83230>
+import 'numpy._core.shape_base' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE81F40>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_ufunc_config.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_ufunc_config.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_ufunc_config.cpython-312.pyc'
+import 'numpy._core._ufunc_config' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE82810>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_asarray.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_asarray.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_asarray.cpython-312.pyc'
+import 'numpy._core._asarray' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDEA1BB0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\arrayprint.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\arrayprint.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\arrayprint.cpython-312.pyc'
+import 'numpy._core.arrayprint' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDEA1D30>
+import 'numpy._core.numeric' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE808F0>
+import 'numpy._core.einsumfunc' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2FAA0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\function_base.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\function_base.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\function_base.cpython-312.pyc'
+import 'numpy._core.function_base' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDE31BE0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\getlimits.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\getlimits.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\getlimits.cpython-312.pyc'
+import 'numpy._core.getlimits' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF24D730>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\memmap.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\memmap.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\memmap.cpython-312.pyc'
+import 'numpy._core.memmap' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDEE9130>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\records.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\records.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\records.cpython-312.pyc'
+import 'numpy._core.records' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDEE94F0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_add_newdocs.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_add_newdocs.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_add_newdocs.cpython-312.pyc'
+import 'numpy._core._add_newdocs' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDEEA210>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_add_newdocs_scalars.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_add_newdocs_scalars.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_add_newdocs_scalars.cpython-312.pyc'
+import 'numpy._core._add_newdocs_scalars' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF3B73E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_dtype.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_dtype.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_dtype.cpython-312.pyc'
+import 'numpy._core._dtype' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDEEA9C0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_dtype_ctypes.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_dtype_ctypes.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_dtype_ctypes.cpython-312.pyc'
+import 'numpy._core._dtype_ctypes' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDEEAE10>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\__pycache__\_internal.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_core\_internal.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_core\\__pycache__\\_internal.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\ctypes\__pycache__\__init__.cpython-312.pyc matches C:\Program Files\Python312\Lib\ctypes\__init__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\ctypes\\__pycache__\\__init__.cpython-312.pyc'
+# extension module '_ctypes' loaded from 'C:\\Program Files\\Python312\\DLLs\\_ctypes.pyd'
+# extension module '_ctypes' executed from 'C:\\Program Files\\Python312\\DLLs\\_ctypes.pyd'
+import '_ctypes' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBCDF22300>
+# C:\Program Files\Python312\Lib\ctypes\__pycache__\_endian.cpython-312.pyc matches C:\Program Files\Python312\Lib\ctypes\_endian.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\ctypes\\__pycache__\\_endian.cpython-312.pyc'
+import 'ctypes._endian' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF23320>
+import 'ctypes' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF20C50>
+import 'numpy._core._internal' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDEEB0B0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\_pytesttester.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_pytesttester.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\_pytesttester.cpython-312.pyc'
+import 'numpy._pytesttester' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF22F60>
+import 'numpy._core' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2E090>
+import 'numpy.__config__' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2D8B0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_arraypad_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_arraypad_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_arraypad_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_index_tricks_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_index_tricks_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_index_tricks_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\matrixlib\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\matrixlib\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\matrixlib\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\matrixlib\__pycache__\defmatrix.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\matrixlib\defmatrix.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\matrixlib\\__pycache__\\defmatrix.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\linalg\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\linalg\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\linalg\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\linalg\__pycache__\_linalg.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\linalg\_linalg.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\linalg\\__pycache__\\_linalg.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_array_like.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_array_like.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_array_like.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_nbit_base.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_nbit_base.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_nbit_base.cpython-312.pyc'
+import 'numpy._typing._nbit_base' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF65340>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_nested_sequence.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_nested_sequence.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_nested_sequence.cpython-312.pyc'
+import 'numpy._typing._nested_sequence' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF65640>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_shape.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_shape.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_shape.cpython-312.pyc'
+import 'numpy._typing._shape' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF65B80>
+import 'numpy._typing._array_like' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF64D40>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_char_codes.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_char_codes.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_char_codes.cpython-312.pyc'
+import 'numpy._typing._char_codes' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF65CA0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_dtype_like.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_dtype_like.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_dtype_like.cpython-312.pyc'
+import 'numpy._typing._dtype_like' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF851C0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_nbit.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_nbit.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_nbit.cpython-312.pyc'
+import 'numpy._typing._nbit' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF85AF0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_scalars.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_scalars.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_scalars.cpython-312.pyc'
+import 'numpy._typing._scalars' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF85D90>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\__pycache__\_ufunc.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_typing\_ufunc.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\_typing\\__pycache__\\_ufunc.cpython-312.pyc'
+import 'numpy._typing._ufunc' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF85FA0>
+import 'numpy._typing' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF47950>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_twodim_base_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_twodim_base_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_twodim_base_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_stride_tricks_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_stride_tricks_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_stride_tricks_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_array_utils_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_array_utils_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_array_utils_impl.cpython-312.pyc'
+import 'numpy.lib._array_utils_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF87080>
+import 'numpy.lib._stride_tricks_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF86870>
+import 'numpy.lib._twodim_base_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF85DF0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\array_utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\array_utils.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\array_utils.cpython-312.pyc'
+import 'numpy.lib.array_utils' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF87320>
+# extension module 'numpy.linalg._umath_linalg' loaded from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\linalg\\_umath_linalg.cp312-win_amd64.pyd'
+# extension module 'numpy.linalg._umath_linalg' executed from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\linalg\\_umath_linalg.cp312-win_amd64.pyd'
+import 'numpy.linalg._umath_linalg' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBCDF873E0>
+import 'numpy.linalg._linalg' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF46120>
+import 'numpy.linalg' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF45E20>
+import 'numpy.matrixlib.defmatrix' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF44D40>
+import 'numpy.matrixlib' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF44A70>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_function_base_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_function_base_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_function_base_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_histograms_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_histograms_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_histograms_impl.cpython-312.pyc'
+import 'numpy.lib._histograms_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFB61B0>
+import 'numpy.lib._function_base_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF45CA0>
+import 'numpy.lib._index_tricks_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF23B90>
+import 'numpy.lib._arraypad_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF234A0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_arraysetops_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_arraysetops_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_arraysetops_impl.cpython-312.pyc'
+import 'numpy.lib._arraysetops_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFC9550>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_arrayterator_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_arrayterator_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_arrayterator_impl.cpython-312.pyc'
+import 'numpy.lib._arrayterator_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFCAE70>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_nanfunctions_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_nanfunctions_impl.cpython-312.pyc'
+import 'numpy.lib._nanfunctions_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFCB290>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_npyio_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_npyio_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_npyio_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\format.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\format.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\format.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_format_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_format_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_format_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_utils_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_utils_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_utils_impl.cpython-312.pyc'
+import 'numpy.lib._utils_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFF6840>
+import 'numpy.lib._format_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFF5DF0>
+import 'numpy.lib.format' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFF5D00>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_datasource.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_datasource.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_datasource.cpython-312.pyc'
+import 'numpy.lib._datasource' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFF70E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_iotools.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_iotools.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_iotools.cpython-312.pyc'
+import 'numpy.lib._iotools' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFF7CE0>
+import 'numpy.lib._npyio_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDFCBF80>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_polynomial_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_polynomial_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_polynomial_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_type_check_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_type_check_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_type_check_impl.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_ufunclike_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_ufunclike_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_ufunclike_impl.cpython-312.pyc'
+import 'numpy.lib._ufunclike_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8A6F90>
+import 'numpy.lib._type_check_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8A64E0>
+import 'numpy.lib._polynomial_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8A4F80>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_shape_base_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_shape_base_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_shape_base_impl.cpython-312.pyc'
+import 'numpy.lib._shape_base_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8A5100>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_version.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_version.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_version.cpython-312.pyc'
+import 'numpy.lib._version' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8A7C20>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\introspect.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\introspect.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\introspect.cpython-312.pyc'
+import 'numpy.lib.introspect' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8D8500>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\mixins.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\mixins.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\mixins.cpython-312.pyc'
+import 'numpy.lib.mixins' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8D86E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\npyio.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\npyio.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\npyio.cpython-312.pyc'
+import 'numpy.lib.npyio' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8DA1E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\scimath.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\scimath.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\scimath.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\_scimath_impl.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\_scimath_impl.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\_scimath_impl.cpython-312.pyc'
+import 'numpy.lib._scimath_impl' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8DA360>
+import 'numpy.lib.scimath' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8DA2A0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\__pycache__\stride_tricks.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\lib\stride_tricks.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\lib\\__pycache__\\stride_tricks.cpython-312.pyc'
+import 'numpy.lib.stride_tricks' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8DAB40>
+import 'numpy.lib' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD2DF10>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\__pycache__\_array_api_info.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\numpy\_array_api_info.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\numpy\\__pycache__\\_array_api_info.cpython-312.pyc'
+import 'numpy._array_api_info' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF6529C0>
+import 'numpy' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD11910>
+import 'pyspark.statcounter' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBFD112E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\rddsampler.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\rddsampler.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\rddsampler.cpython-312.pyc'
+import 'pyspark.rddsampler' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCDF23950>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\storagelevel.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\storagelevel.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\storagelevel.cpython-312.pyc'
+import 'pyspark.storagelevel' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8DAE10>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resource\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resource\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\resource\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resource\__pycache__\information.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resource\information.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\resource\\__pycache__\\information.cpython-312.pyc'
+import 'pyspark.resource.information' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8DB2F0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resource\__pycache__\requests.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resource\requests.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\resource\\__pycache__\\requests.cpython-312.pyc'
+import 'pyspark.resource.requests' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8DB500>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resource\__pycache__\profile.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\resource\profile.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\resource\\__pycache__\\profile.cpython-312.pyc'
+import 'pyspark.resource.profile' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8F83B0>
+import 'pyspark.resource' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8DB290>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\shuffle.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\shuffle.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\shuffle.cpython-312.pyc'
+import 'gc' # <class '_frozen_importlib.BuiltinImporter'>
+import 'pyspark.shuffle' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8F8980>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\traceback_utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\traceback_utils.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\traceback_utils.cpython-312.pyc'
+import 'pyspark.traceback_utils' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8F9F10>
+import 'pyspark.core.rdd' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF892180>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\__pycache__\files.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\files.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\core\\__pycache__\\files.cpython-312.pyc'
+import 'pyspark.core.files' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF8FBE60>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\__pycache__\status.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\status.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\core\\__pycache__\\status.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\__future__.cpython-312.pyc matches C:\Program Files\Python312\Lib\__future__.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\__future__.cpython-312.pyc'
+import '__future__' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF9247D0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\version.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\version.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\version.cpython-312.pyc'
+import 'py4j.version' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF924E00>
+import 'py4j' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF924650>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\java_collections.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\java_collections.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\java_collections.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\compat.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\compat.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\compat.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\queue.cpython-312.pyc matches C:\Program Files\Python312\Lib\queue.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\queue.cpython-312.pyc'
+# extension module '_queue' loaded from 'C:\\Program Files\\Python312\\DLLs\\_queue.pyd'
+# extension module '_queue' executed from 'C:\\Program Files\\Python312\\DLLs\\_queue.pyd'
+import '_queue' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBCF927DD0>
+import 'queue' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF927260>
+import 'py4j.compat' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF9267E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\java_gateway.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\java_gateway.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\java_gateway.cpython-312.pyc'
+# code object from C:\Program Files\Python312\Lib\pydoc.py
+# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pydoc.cpython-312.pyc': PermissionError(13, 'Permission denied')
+# C:\Program Files\Python312\Lib\__pycache__\pkgutil.cpython-312.pyc matches C:\Program Files\Python312\Lib\pkgutil.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pkgutil.cpython-312.pyc'
+import 'pkgutil' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF952E70>
+# C:\Program Files\Python312\Lib\__pycache__\sysconfig.cpython-312.pyc matches C:\Program Files\Python312\Lib\sysconfig.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\sysconfig.cpython-312.pyc'
+import 'sysconfig' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF953830>
+import 'pydoc' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF952C00>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\finalizer.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\finalizer.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\finalizer.cpython-312.pyc'
+import 'py4j.finalizer' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF9789B0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\protocol.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\protocol.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\protocol.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\base64.cpython-312.pyc matches C:\Program Files\Python312\Lib\base64.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\base64.cpython-312.pyc'
+import 'base64' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF979BE0>
+# C:\Program Files\Python312\Lib\__pycache__\decimal.cpython-312.pyc matches C:\Program Files\Python312\Lib\decimal.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\decimal.cpython-312.pyc'
+# extension module '_decimal' loaded from 'C:\\Program Files\\Python312\\DLLs\\_decimal.pyd'
+# extension module '_decimal' executed from 'C:\\Program Files\\Python312\\DLLs\\_decimal.pyd'
+import '_decimal' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBCF97AD20>
+import 'decimal' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF97AB40>
+import 'py4j.protocol' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF978D40>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\signals.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\signals.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\signals.cpython-312.pyc'
+import 'py4j.signals' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF97BCE0>
+import 'py4j.java_gateway' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF926990>
+import 'py4j.java_collections' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF924D10>
+import 'pyspark.core.status' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF924200>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\__pycache__\broadcast.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\broadcast.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\core\\__pycache__\\broadcast.cpython-312.pyc'
+import 'pyspark.core.broadcast' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF988CB0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\conf.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\conf.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\conf.cpython-312.pyc'
+import 'pyspark.conf' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF989970>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\accumulators.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\accumulators.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\accumulators.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\socketserver.cpython-312.pyc matches C:\Program Files\Python312\Lib\socketserver.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\socketserver.cpython-312.pyc'
+import 'socketserver' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF98AC00>
+import 'pyspark.accumulators' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF98A120>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\taskcontext.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\taskcontext.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\taskcontext.cpython-312.pyc'
+import 'pyspark.taskcontext' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBCF98A870>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\profiler.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\profiler.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\profiler.cpython-312.pyc'
+# code object from C:\Program Files\Python312\Lib\cProfile.py
+# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\cProfile.cpython-312.pyc': PermissionError(13, 'Permission denied')
+import '_lsprof' # <class '_frozen_importlib.BuiltinImporter'>
+# code object from C:\Program Files\Python312\Lib\profile.py
+# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\profile.cpython-312.pyc': PermissionError(13, 'Permission denied')
+import 'profile' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01A2B40>
+import 'cProfile' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01A2810>
+# code object from C:\Program Files\Python312\Lib\pstats.py
+# could not create 'C:\\Program Files\\Python312\\Lib\\__pycache__\\pstats.cpython-312.pyc': PermissionError(13, 'Permission denied')
+import 'pstats' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01A2B70>
+import 'pyspark.profiler' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01A15B0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\version.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\version.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\version.cpython-312.pyc'
+import 'pyspark.version' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01A1D60>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\_globals.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\_globals.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\_globals.cpython-312.pyc'
+import 'pyspark._globals' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01A2300>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\__pycache__\context.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\context.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\core\\__pycache__\\context.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\java_gateway.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\java_gateway.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\java_gateway.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\__pycache__\clientserver.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\clientserver.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\py4j\\__pycache__\\clientserver.cpython-312.pyc'
+import 'py4j.clientserver' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01C51C0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\find_spark_home.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\find_spark_home.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\find_spark_home.cpython-312.pyc'
+import 'pyspark.find_spark_home' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01C6420>
+import 'pyspark.java_gateway' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01C4D70>
+import 'pyspark.core.context' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01A35C0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\types.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\types.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\types.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\calendar.cpython-312.pyc matches C:\Program Files\Python312\Lib\calendar.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\calendar.cpython-312.pyc'
+import 'calendar' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01C9AF0>
+import 'array' # <class '_frozen_importlib.BuiltinImporter'>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\utils.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\utils.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\__pycache__\captured.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\captured.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\errors\\exceptions\\__pycache__\\captured.cpython-312.pyc'
+import 'pyspark.errors.exceptions.captured' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0217320>
+import 'pyspark.sql.utils' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0216180>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\variant_utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\variant_utils.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\variant_utils.cpython-312.pyc'
+# code object from C:\Program Files\Python312\Lib\zoneinfo\__init__.py
+# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\__init__.cpython-312.pyc': PermissionError(13, 'Permission denied')
+# code object from C:\Program Files\Python312\Lib\zoneinfo\_tzpath.py
+# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\_tzpath.cpython-312.pyc': PermissionError(13, 'Permission denied')
+import 'zoneinfo._tzpath' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02199D0>
+# code object from C:\Program Files\Python312\Lib\zoneinfo\_common.py
+# could not create 'C:\\Program Files\\Python312\\Lib\\zoneinfo\\__pycache__\\_common.cpython-312.pyc': PermissionError(13, 'Permission denied')
+import 'zoneinfo._common' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0219A90>
+# extension module '_zoneinfo' loaded from 'C:\\Program Files\\Python312\\DLLs\\_zoneinfo.pyd'
+# extension module '_zoneinfo' executed from 'C:\\Program Files\\Python312\\DLLs\\_zoneinfo.pyd'
+import '_zoneinfo' # <_frozen_importlib_external.ExtensionFileLoader object at 0x000001EBD0219B50>
+import 'zoneinfo' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0219760>
+import 'pyspark.sql.variant_utils' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0218470>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\geo_utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\geo_utils.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\geo_utils.cpython-312.pyc'
+import 'pyspark.sql.geo_utils' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD021A900>
+import 'pyspark.sql.types' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01C7CB0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\context.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\context.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\context.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\session.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\session.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\session.cpython-312.pyc'
+# C:\Program Files\Python312\Lib\__pycache__\filecmp.cpython-312.pyc matches C:\Program Files\Python312\Lib\filecmp.py
+# code object from 'C:\\Program Files\\Python312\\Lib\\__pycache__\\filecmp.cpython-312.pyc'
+import 'filecmp' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02201D0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\conf.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\conf.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\conf.cpython-312.pyc'
+import 'pyspark.sql.conf' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02219D0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\dataframe.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\dataframe.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\dataframe.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\column.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\column.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\column.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\tvf_argument.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\tvf_argument.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\tvf_argument.cpython-312.pyc'
+import 'pyspark.sql.tvf_argument' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02A9A60>
+import 'pyspark.sql.column' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02A89E0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\readwriter.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\readwriter.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\readwriter.cpython-312.pyc'
+import 'pyspark.sql.readwriter' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02AF110>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\merge.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\merge.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\merge.cpython-312.pyc'
+import 'pyspark.sql.merge' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B0A40>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\query.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\query.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\query.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\listener.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\listener.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\listener.cpython-312.pyc'
+import 'pyspark.sql.streaming.listener' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B1F40>
+import 'pyspark.sql.streaming.query' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B1400>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\readwriter.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\readwriter.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\readwriter.cpython-312.pyc'
+import 'pyspark.sql.streaming.readwriter' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B4F50>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\stateful_processor.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\stateful_processor.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\stateful_processor.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\stateful_processor_api_client.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\stateful_processor_api_client.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\stateful_processor_api_client.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\pandas\\__pycache__\\__init__.cpython-312.pyc'
+import 'pyspark.sql.pandas' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B7E90>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__pycache__\serializers.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\serializers.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\pandas\\__pycache__\\serializers.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\conversion.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\conversion.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\conversion.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__pycache__\types.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\types.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\pandas\\__pycache__\\types.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\__pycache__\loose_version.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\loose_version.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\__pycache__\\loose_version.cpython-312.pyc'
+import 'pyspark.loose_version' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02BE8D0>
+import 'pyspark.sql.pandas.types' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02BC2F0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__pycache__\utils.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\utils.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\pandas\\__pycache__\\utils.cpython-312.pyc'
+import 'pyspark.sql.pandas.utils' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02BED20>
+import 'pyspark.sql.conversion' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02BA9F0>
+import 'pyspark.sql.pandas.serializers' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B7F50>
+import 'pyspark.sql.streaming.stateful_processor_api_client' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B6BA0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\list_state_client.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\list_state_client.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\list_state_client.cpython-312.pyc'
+import 'pyspark.sql.streaming.list_state_client' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02BFF80>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\map_state_client.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\map_state_client.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\map_state_client.cpython-312.pyc'
+import 'pyspark.sql.streaming.map_state_client' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02C0530>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\value_state_client.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\value_state_client.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\value_state_client.cpython-312.pyc'
+import 'pyspark.sql.streaming.value_state_client' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02C0EF0>
+import 'pyspark.sql.streaming.stateful_processor' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B5D30>
+import 'pyspark.sql.streaming' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02B1190>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\table_arg.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\table_arg.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\table_arg.cpython-312.pyc'
+import 'pyspark.sql.table_arg' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02C1580>
+import 'pyspark.sql.dataframe' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0223D40>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\functions\__pycache__\__init__.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\functions\__init__.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\functions\\__pycache__\\__init__.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\functions\__pycache__\builtin.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\functions\builtin.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\functions\\__pycache__\\builtin.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\udf.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\udf.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\udf.cpython-312.pyc'
+import 'pyspark.sql.udf' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02CF4D0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\udtf.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\udtf.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\udtf.cpython-312.pyc'
+import 'pyspark.sql.udtf' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02D2D20>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__pycache__\functions.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\functions.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\pandas\\__pycache__\\functions.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__pycache__\typehints.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\typehints.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\pandas\\__pycache__\\typehints.cpython-312.pyc'
+import 'pyspark.sql.pandas.typehints' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD03D86B0>
+import 'pyspark.sql.pandas.functions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02D3D40>
+import 'pyspark.sql.functions.builtin' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02CABD0>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\functions\__pycache__\partitioning.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\functions\partitioning.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\functions\\__pycache__\\partitioning.cpython-312.pyc'
+import 'pyspark.sql.functions.partitioning' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02AF050>
+import 'pyspark.sql.functions' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD02C9E20>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__pycache__\conversion.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\conversion.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\pandas\\__pycache__\\conversion.cpython-312.pyc'
+import 'pyspark.sql.pandas.conversion' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0246690>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\profiler.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\profiler.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\profiler.cpython-312.pyc'
+import 'pyspark.sql.profiler' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0247770>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\sql_formatter.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\sql_formatter.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\sql_formatter.cpython-312.pyc'
+import 'pyspark.sql.sql_formatter' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0568770>
+import 'pyspark.sql.session' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD021ED80>
+import 'pyspark.sql.context' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01C9430>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\catalog.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\catalog.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\catalog.cpython-312.pyc'
+import 'pyspark.sql.catalog' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD0569760>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\group.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\group.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\group.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\__pycache__\group_ops.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\pandas\group_ops.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\pandas\\__pycache__\\group_ops.cpython-312.pyc'
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\__pycache__\state.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\streaming\state.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\streaming\\__pycache__\\state.cpython-312.pyc'
+import 'pyspark.sql.streaming.state' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD058C4A0>
+import 'pyspark.sql.pandas.group_ops' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD056BC50>
+import 'pyspark.sql.group' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD056B620>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\observation.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\observation.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\observation.cpython-312.pyc'
+import 'pyspark.sql.observation' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD058CC50>
+# C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\__pycache__\window.cpython-312.pyc matches C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\sql\window.py
+# code object from 'C:\\Users\\2000209445\\Desktop\\FINTEL_UPDATE\\gold_venv\\Lib\\site-packages\\pyspark\\sql\\__pycache__\\window.cpython-312.pyc'
+import 'pyspark.sql.window' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD058D0D0>
+import 'pyspark.sql' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBD01C7710>
+import 'pyspark' # <_frozen_importlib_external.SourceFileLoader object at 0x000001EBBF21A870>
+WORKER FILE: C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\worker.py
+EXISTS: True
+SIZE: 140526
+# clear sys.path_importer_cache
+# clear sys.path_hooks
+# clear builtins._
+# clear sys.path
+# clear sys.argv
+# clear sys.ps1
+# clear sys.ps2
+# clear sys.last_exc
+# clear sys.last_type
+# clear sys.last_value
+# clear sys.last_traceback
+# clear sys.__interactivehook__
+# clear sys.meta_path
+# restore sys.stdin
+# restore sys.stdout
+# restore sys.stderr
+# cleanup[2] removing sys
+# cleanup[2] removing builtins
+# cleanup[2] removing _frozen_importlib
+# cleanup[2] removing _imp
+# cleanup[2] removing _thread
+# cleanup[2] removing _warnings
+# cleanup[2] removing _weakref
+# cleanup[2] removing winreg
+# cleanup[2] removing _io
+# cleanup[2] removing marshal
+# cleanup[2] removing nt
+# cleanup[2] removing _frozen_importlib_external
+# cleanup[2] removing time
+# cleanup[2] removing zipimport
+# cleanup[2] removing faulthandler
+# cleanup[2] removing _codecs
+# cleanup[2] removing codecs
+# cleanup[2] removing encodings.aliases
+# cleanup[2] removing encodings
+# cleanup[2] removing encodings.utf_8
+# cleanup[2] removing encodings.cp1252
+# cleanup[2] removing _signal
+# cleanup[2] removing _abc
+# cleanup[2] removing abc
+# cleanup[2] removing io
+# cleanup[2] removing __main__
+# destroy __main__
+# cleanup[2] removing _stat
+# cleanup[2] removing stat
+# cleanup[2] removing _collections_abc
+# cleanup[2] removing genericpath
+# cleanup[2] removing _winapi
+# cleanup[2] removing ntpath
+# cleanup[2] removing os.path
+# cleanup[2] removing os
+# cleanup[2] removing _sitebuiltins
+# cleanup[2] removing site
+# destroy site
+# cleanup[2] removing itertools
+# cleanup[2] removing keyword
+# cleanup[2] removing _operator
+# cleanup[2] removing operator
+# cleanup[2] removing reprlib
+# destroy reprlib
+# cleanup[2] removing _collections
+# cleanup[2] removing collections
+# cleanup[2] removing types
+# cleanup[2] removing _functools
+# cleanup[2] removing functools
+# cleanup[2] removing collections.abc
+# cleanup[2] removing copyreg
+# cleanup[2] removing contextlib
+# cleanup[2] removing enum
+# cleanup[2] removing _sre
+# cleanup[2] removing re._constants
+# cleanup[2] removing re._parser
+# cleanup[2] removing re._casefix
+# cleanup[2] removing re._compiler
+# cleanup[2] removing re
+# cleanup[2] removing warnings
+# cleanup[2] removing _typing
+# cleanup[2] removing typing
+# cleanup[2] removing _weakrefset
+# destroy _weakrefset
+# cleanup[2] removing weakref
+# cleanup[2] removing copy
+# cleanup[2] removing _wmi
+# cleanup[2] removing platform
+# cleanup[2] removing threading
+# cleanup[2] removing token
+# cleanup[2] removing _tokenize
+# cleanup[2] removing tokenize
+# cleanup[2] removing linecache
+# cleanup[2] removing textwrap
+# cleanup[2] removing traceback
+# cleanup[2] removing _socket
+# cleanup[2] removing math
+# cleanup[2] removing select
+# cleanup[2] removing selectors
+# cleanup[2] removing errno
+# cleanup[2] removing socket
+# cleanup[2] removing pyspark.errors.exceptions
+# cleanup[2] removing pyspark.errors.exceptions.tblib
+# cleanup[2] removing _ast
+# destroy _ast
+# cleanup[2] removing ast
+# cleanup[2] removing _opcode
+# cleanup[2] removing opcode
+# cleanup[2] removing dis
+# cleanup[2] removing importlib._bootstrap
+# cleanup[2] removing importlib._bootstrap_external
+# cleanup[2] removing importlib
+# cleanup[2] removing importlib.machinery
+# cleanup[2] removing inspect
+# cleanup[2] removing _json
+# cleanup[2] removing json.scanner
+# cleanup[2] removing json.decoder
+# cleanup[2] removing json.encoder
+# cleanup[2] removing json
+# cleanup[2] removing posixpath
+# cleanup[2] removing fnmatch
+# cleanup[2] removing urllib
+# cleanup[2] removing ipaddress
+# cleanup[2] removing urllib.parse
+# cleanup[2] removing pathlib
+# cleanup[2] removing zlib
+# cleanup[2] removing _compression
+# cleanup[2] removing _bz2
+# cleanup[2] removing bz2
+# cleanup[2] removing _lzma
+# cleanup[2] removing lzma
+# cleanup[2] removing shutil
+# cleanup[2] removing _bisect
+# cleanup[2] removing bisect
+# cleanup[2] removing _random
+# cleanup[2] removing _sha2
+# cleanup[2] removing random
+# cleanup[2] removing tempfile
+# cleanup[2] removing importlib.resources.abc
+# cleanup[2] removing importlib.resources._adapters
+# cleanup[2] removing importlib.resources._common
+# cleanup[2] removing importlib.resources._legacy
+# cleanup[2] removing importlib.resources
+# cleanup[2] removing binascii
+# cleanup[2] removing importlib._abc
+# cleanup[2] removing importlib.util
+# cleanup[2] removing _struct
+# cleanup[2] removing struct
+# cleanup[2] removing zipfile._path.glob
+# cleanup[2] removing zipfile._path
+# cleanup[2] removing zipfile
+# cleanup[2] removing importlib.resources._itertools
+# cleanup[2] removing importlib.resources.readers
+# cleanup[2] removing importlib.readers
+# cleanup[2] removing pyspark.errors.error_classes
+# cleanup[2] removing pyspark.errors.utils
+# cleanup[2] removing _string
+# cleanup[2] removing string
+# cleanup[2] removing atexit
+# cleanup[2] removing logging
+# cleanup[2] removing pyspark.logger.logger
+# cleanup[2] removing pyspark.logger
+# cleanup[2] removing _compat_pickle
+# cleanup[2] removing _pickle
+# cleanup[2] removing pickle
+# cleanup[2] removing pyspark.errors.exceptions.base
+# cleanup[2] removing pyspark.errors
+# cleanup[2] removing dataclasses
+# cleanup[2] removing _uuid
+# cleanup[2] removing uuid
+# cleanup[2] removing pyspark.cloudpickle.cloudpickle
+# cleanup[2] removing pyspark.cloudpickle
+# cleanup[2] removing pyspark.serializers
+# cleanup[2] removing pyspark.util
+# cleanup[2] removing pyspark.core
+# cleanup[2] removing shlex
+# cleanup[2] removing _heapq
+# cleanup[2] removing heapq
+# cleanup[2] removing _locale
+# cleanup[2] removing locale
+# cleanup[2] removing signal
+# cleanup[2] removing msvcrt
+# cleanup[2] removing subprocess
+# cleanup[2] removing pyspark.resultiterable
+# cleanup[2] removing pyspark.join
+# cleanup[2] removing numpy.version
+# cleanup[2] removing numpy._expired_attrs_2_0
+# cleanup[2] removing numpy._utils._conversions
+# cleanup[2] removing numpy._utils
+# cleanup[2] removing numpy._globals
+# cleanup[2] removing numpy._distributor_init
+# cleanup[2] removing _datetime
+# cleanup[2] removing datetime
+# cleanup[2] removing numpy.exceptions
+# cleanup[2] removing numpy._core._exceptions
+# cleanup[2] removing _contextvars
+# cleanup[2] removing contextvars
+# destroy contextvars
+# cleanup[2] removing numpy._core.printoptions
+# destroy numpy._core.printoptions
+# cleanup[2] removing numpy.dtypes
+# cleanup[2] removing numpy._core._multiarray_umath
+# cleanup[2] removing numpy._utils._inspect
+# cleanup[2] removing numpy._core.overrides
+# cleanup[2] removing numpy._core.multiarray
+# cleanup[2] removing numpy._core.umath
+# cleanup[2] removing numbers
+# cleanup[2] removing numpy._core._string_helpers
+# cleanup[2] removing numpy._core._type_aliases
+# cleanup[2] removing numpy._core.numerictypes
+# cleanup[2] removing numpy._core._methods
+# cleanup[2] removing numpy._core.fromnumeric
+# cleanup[2] removing numpy._core.shape_base
+# cleanup[2] removing numpy._core._ufunc_config
+# cleanup[2] removing numpy._core._asarray
+# cleanup[2] removing numpy._core.arrayprint
+# cleanup[2] removing numpy._core.numeric
+# cleanup[2] removing numpy._core.einsumfunc
+# cleanup[2] removing numpy._core.function_base
+# cleanup[2] removing numpy._core.getlimits
+# cleanup[2] removing numpy._core.memmap
+# destroy numpy._core.memmap
+# cleanup[2] removing numpy._core.records
+# cleanup[2] removing numpy._core._add_newdocs
+# cleanup[2] removing numpy._core._add_newdocs_scalars
+# cleanup[2] removing numpy._core._dtype
+# cleanup[2] removing numpy._core._dtype_ctypes
+# cleanup[2] removing _ctypes
+# cleanup[2] removing ctypes._endian
+# cleanup[2] removing ctypes
+# cleanup[2] removing numpy._core._internal
+# cleanup[2] removing numpy._pytesttester
+# cleanup[2] removing numpy._core
+# cleanup[2] removing numpy.__config__
+# cleanup[2] removing numpy._typing._nbit_base
+# cleanup[2] removing numpy._typing._nested_sequence
+# cleanup[2] removing numpy._typing._shape
+# cleanup[2] removing numpy._typing._array_like
+# cleanup[2] removing numpy._typing._char_codes
+# cleanup[2] removing numpy._typing._dtype_like
+# cleanup[2] removing numpy._typing._nbit
+# cleanup[2] removing numpy._typing._scalars
+# cleanup[2] removing numpy._typing._ufunc
+# cleanup[2] removing numpy._typing
+# cleanup[2] removing numpy.lib._array_utils_impl
+# cleanup[2] removing numpy.lib._stride_tricks_impl
+# cleanup[2] removing numpy.lib._twodim_base_impl
+# cleanup[2] removing numpy.lib.array_utils
+# cleanup[2] removing numpy.linalg._umath_linalg
+# cleanup[2] removing numpy.linalg._linalg
+# cleanup[2] removing numpy.linalg
+# cleanup[2] removing numpy.matrixlib.defmatrix
+# cleanup[2] removing numpy.matrixlib
+# cleanup[2] removing numpy.lib._histograms_impl
+# cleanup[2] removing numpy.lib._function_base_impl
+# cleanup[2] removing numpy.lib._index_tricks_impl
+# cleanup[2] removing numpy.lib._arraypad_impl
+# cleanup[2] removing numpy.lib._arraysetops_impl
+# cleanup[2] removing numpy.lib._arrayterator_impl
+# cleanup[2] removing numpy.lib._nanfunctions_impl
+# cleanup[2] removing numpy.lib._utils_impl
+# cleanup[2] removing numpy.lib._format_impl
+# cleanup[2] removing numpy.lib.format
+# cleanup[2] removing numpy.lib._datasource
+# cleanup[2] removing numpy.lib._iotools
+# cleanup[2] removing numpy.lib._npyio_impl
+# cleanup[2] removing numpy.lib._ufunclike_impl
+# cleanup[2] removing numpy.lib._type_check_impl
+# cleanup[2] removing numpy.lib._polynomial_impl
+# cleanup[2] removing numpy.lib._shape_base_impl
+# cleanup[2] removing numpy.lib._version
+# cleanup[2] removing numpy.lib.introspect
+# cleanup[2] removing numpy.lib.mixins
+# cleanup[2] removing numpy.lib.npyio
+# cleanup[2] removing numpy.lib._scimath_impl
+# cleanup[2] removing numpy.lib.scimath
+# cleanup[2] removing numpy.lib.stride_tricks
+# cleanup[2] removing numpy.lib
+# cleanup[2] removing numpy._array_api_info
+# cleanup[2] removing numpy
+# cleanup[2] removing pyspark.statcounter
+# cleanup[2] removing pyspark.rddsampler
+# cleanup[2] removing pyspark.storagelevel
+# cleanup[2] removing pyspark.resource.information
+# cleanup[2] removing pyspark.resource.requests
+# cleanup[2] removing pyspark.resource.profile
+# cleanup[2] removing pyspark.resource
+# cleanup[2] removing gc
+# cleanup[2] removing pyspark.shuffle
+# cleanup[2] removing pyspark.traceback_utils
+# cleanup[2] removing pyspark.core.rdd
+# cleanup[2] removing pyspark.core.files
+# cleanup[2] removing __future__
+# cleanup[2] removing py4j.version
+# cleanup[2] removing py4j
+# destroy py4j
+# destroy py4j.version
+# cleanup[2] removing _queue
+# cleanup[2] removing queue
+# cleanup[2] removing py4j.compat
+# destroy py4j.compat
+# cleanup[2] removing pkgutil
+# cleanup[2] removing sysconfig
+# cleanup[2] removing pydoc
+# destroy pydoc
+# cleanup[2] removing py4j.finalizer
+# destroy py4j.finalizer
+# cleanup[2] removing base64
+# cleanup[2] removing _decimal
+# cleanup[2] removing decimal
+# cleanup[2] removing py4j.protocol
+# cleanup[2] removing py4j.signals
+# destroy py4j.signals
+# cleanup[2] removing py4j.java_gateway
+# destroy py4j.java_gateway
+# cleanup[2] removing py4j.java_collections
+# destroy py4j.java_collections
+# cleanup[2] removing pyspark.core.status
+# cleanup[2] removing pyspark.core.broadcast
+# cleanup[2] removing pyspark.rdd
+# cleanup[2] removing pyspark.files
+# cleanup[2] removing pyspark.status
+# cleanup[2] removing pyspark.broadcast
+# cleanup[2] removing pyspark.conf
+# cleanup[2] removing socketserver
+# cleanup[2] removing pyspark.accumulators
+# cleanup[2] removing pyspark.taskcontext
+# cleanup[2] removing _lsprof
+# cleanup[2] removing profile
+# cleanup[2] removing cProfile
+# cleanup[2] removing pstats
+# cleanup[2] removing pyspark.profiler
+# cleanup[2] removing pyspark.version
+# cleanup[2] removing pyspark._globals
+# cleanup[2] removing py4j.clientserver
+# destroy py4j.clientserver
+# cleanup[2] removing pyspark.find_spark_home
+# cleanup[2] removing pyspark.java_gateway
+# cleanup[2] removing pyspark.core.context
+# cleanup[2] removing pyspark.context
+# cleanup[2] removing calendar
+# cleanup[2] removing array
+# cleanup[2] removing pyspark.errors.exceptions.captured
+# cleanup[2] removing pyspark.sql.utils
+# cleanup[2] removing zoneinfo._tzpath
+# cleanup[2] removing zoneinfo._common
+# cleanup[2] removing _zoneinfo
+# cleanup[2] removing zoneinfo
+# destroy zoneinfo
+# cleanup[2] removing pyspark.sql.variant_utils
+# cleanup[2] removing pyspark.sql.geo_utils
+# cleanup[2] removing pyspark.sql.types
+# cleanup[2] removing filecmp
+# cleanup[2] removing pyspark.sql.conf
+# cleanup[2] removing pyspark.sql.tvf_argument
+# cleanup[2] removing pyspark.sql.column
+# cleanup[2] removing pyspark.sql.readwriter
+# cleanup[2] removing pyspark.sql.merge
+# cleanup[2] removing pyspark.sql.streaming.listener
+# cleanup[2] removing pyspark.sql.streaming.query
+# cleanup[2] removing pyspark.sql.streaming.readwriter
+# cleanup[2] removing pyspark.sql.pandas
+# cleanup[2] removing pyspark.loose_version
+# cleanup[2] removing pyspark.sql.pandas.types
+# cleanup[2] removing pyspark.sql.pandas.utils
+# cleanup[2] removing pyspark.sql.conversion
+# cleanup[2] removing pyspark.sql.pandas.serializers
+# cleanup[2] removing pyspark.sql.streaming.stateful_processor_api_client
+# cleanup[2] removing pyspark.sql.streaming.list_state_client
+# cleanup[2] removing pyspark.sql.streaming.map_state_client
+# cleanup[2] removing pyspark.sql.streaming.value_state_client
+# cleanup[2] removing pyspark.sql.streaming.stateful_processor
+# cleanup[2] removing pyspark.sql.streaming
+# cleanup[2] removing pyspark.sql.table_arg
+# cleanup[2] removing pyspark.sql.dataframe
+# cleanup[2] removing pyspark.sql.udf
+# cleanup[2] removing pyspark.sql.udtf
+# cleanup[2] removing pyspark.sql.pandas.typehints
+# cleanup[2] removing pyspark.sql.pandas.functions
+# cleanup[2] removing pyspark.sql.functions.builtin
+# cleanup[2] removing pyspark.sql.functions.partitioning
+# cleanup[2] removing pyspark.sql.functions
+# cleanup[2] removing pyspark.sql.pandas.conversion
+# cleanup[2] removing pyspark.sql.profiler
+# cleanup[2] removing pyspark.sql.sql_formatter
+# cleanup[2] removing pyspark.sql.session
+# cleanup[2] removing pyspark.sql.context
+# cleanup[2] removing pyspark.sql.catalog
+# cleanup[2] removing pyspark.sql.streaming.state
+# cleanup[2] removing pyspark.sql.pandas.group_ops
+# cleanup[2] removing pyspark.sql.group
+# cleanup[2] removing pyspark.sql.observation
+# cleanup[2] removing pyspark.sql.window
+# cleanup[2] removing pyspark.sql
+# cleanup[2] removing pyspark
+# destroy _sitebuiltins
+# destroy _contextvars
+# destroy zoneinfo._tzpath
+# cleanup[3] wiping pyspark
+# destroy pyspark._globals
+# destroy pyspark.logger
+# destroy pyspark.logger.logger
+# destroy pyspark.errors
+# destroy pyspark.errors.exceptions
+# destroy pyspark.errors.error_classes
+# destroy pyspark.errors.utils
+# destroy pyspark.serializers
+# destroy pyspark.util
+# destroy pyspark.core
+# destroy pyspark.resultiterable
+# destroy pyspark.join
+# destroy pyspark.statcounter
+# destroy pyspark.rddsampler
+# destroy pyspark.storagelevel
+# destroy pyspark.resource
+# destroy pyspark.resource.information
+# destroy pyspark.resource.requests
+# destroy pyspark.resource.profile
+# destroy pyspark.shuffle
+# destroy pyspark.traceback_utils
+# destroy pyspark.core.rdd
+# destroy pyspark.core.files
+# destroy pyspark.core.status
+# destroy pyspark.core.broadcast
+# destroy pyspark.conf
+# destroy pyspark.taskcontext
+# destroy pyspark.profiler
+# destroy pyspark.version
+# destroy pyspark.find_spark_home
+# destroy pyspark.java_gateway
+# destroy pyspark.core.context
+# destroy pyspark.loose_version
+# destroy pyspark.sql
+# destroy pyspark.sql.variant_utils
+# destroy pyspark.sql.geo_utils
+# destroy pyspark.sql.types
+# destroy pyspark.sql.conf
+# destroy pyspark.sql.tvf_argument
+# destroy pyspark.sql.column
+# destroy pyspark.sql.readwriter
+# destroy pyspark.sql.merge
+# destroy pyspark.sql.pandas
+# destroy pyspark.sql.pandas.types
+# destroy pyspark.sql.pandas.utils
+# destroy pyspark.sql.pandas.serializers
+# destroy pyspark.sql.pandas.typehints
+# destroy pyspark.sql.pandas.functions
+# destroy pyspark.sql.pandas.conversion
+# destroy pyspark.sql.pandas.group_ops
+# destroy pyspark.sql.conversion
+# destroy pyspark.sql.streaming
+# destroy pyspark.sql.streaming.listener
+# destroy pyspark.sql.streaming.query
+# destroy pyspark.sql.streaming.readwriter
+# destroy pyspark.sql.streaming.stateful_processor_api_client
+# destroy pyspark.sql.streaming.list_state_client
+# destroy pyspark.sql.streaming.map_state_client
+# destroy pyspark.sql.streaming.value_state_client
+# destroy pyspark.sql.streaming.stateful_processor
+# destroy pyspark.sql.streaming.state
+# destroy pyspark.sql.table_arg
+# destroy pyspark.sql.dataframe
+# destroy pyspark.sql.udf
+# destroy pyspark.sql.udtf
+# destroy pyspark.sql.functions
+# destroy pyspark.sql.functions.builtin
+# destroy pyspark.sql.functions.partitioning
+# destroy pyspark.sql.profiler
+# destroy pyspark.sql.sql_formatter
+# destroy pyspark.sql.session
+# destroy pyspark.sql.context
+# destroy pyspark.sql.catalog
+# destroy pyspark.sql.group
+# destroy pyspark.sql.observation
+# destroy pyspark.sql.window
+# cleanup[3] wiping filecmp
+# cleanup[3] wiping _zoneinfo
+# cleanup[3] wiping zoneinfo._common
+# cleanup[3] wiping pyspark.sql.utils
+# cleanup[3] wiping pyspark.errors.exceptions.captured
+# cleanup[3] wiping array
+# cleanup[3] wiping calendar
+# cleanup[3] wiping pstats
+# cleanup[3] wiping cProfile
+# destroy profile
+# cleanup[3] wiping _lsprof
+# cleanup[3] wiping pyspark.accumulators
+# destroy socketserver
+# cleanup[3] wiping py4j.protocol
+# cleanup[3] wiping decimal
+# cleanup[3] wiping _decimal
+# cleanup[3] wiping base64
+# cleanup[3] wiping sysconfig
+# cleanup[3] wiping pkgutil
+# destroy zipimport
+# cleanup[3] wiping queue
+# cleanup[3] wiping _queue
+# cleanup[3] wiping __future__
+# cleanup[3] wiping gc
+# cleanup[3] wiping numpy
+# destroy numpy._expired_attrs_2_0
+# destroy numpy._utils
+# destroy numpy._globals
+# destroy numpy._distributor_init
+# destroy numpy._pytesttester
+# destroy numpy._core
+# destroy numpy._typing
+# destroy numpy._typing._nbit_base
+# destroy numpy._typing._nested_sequence
+# destroy numpy._typing._shape
+# destroy numpy._typing._array_like
+# destroy numpy._typing._char_codes
+# destroy numpy._typing._dtype_like
+# destroy numpy._typing._nbit
+# destroy numpy._typing._scalars
+# destroy numpy._typing._ufunc
+# destroy numpy._array_api_info
+# destroy numpy.version
+# destroy numpy.exceptions
+# destroy numpy.dtypes
+# destroy numpy.__config__
+# destroy numpy.linalg
+# destroy numpy.linalg._linalg
+# destroy numpy.lib
+# cleanup[3] wiping numpy.lib.stride_tricks
+# cleanup[3] wiping numpy.lib.scimath
+# cleanup[3] wiping numpy.lib._scimath_impl
+# cleanup[3] wiping numpy.lib.npyio
+# cleanup[3] wiping numpy.lib.mixins
+# cleanup[3] wiping numpy.lib.introspect
+# cleanup[3] wiping numpy.lib._version
+# cleanup[3] wiping numpy.lib._shape_base_impl
+# cleanup[3] wiping numpy.lib._polynomial_impl
+# cleanup[3] wiping numpy.lib._type_check_impl
+# cleanup[3] wiping numpy.lib._ufunclike_impl
+# cleanup[3] wiping numpy.lib._npyio_impl
+# cleanup[3] wiping numpy.lib._iotools
+# cleanup[3] wiping numpy.lib._datasource
+# cleanup[3] wiping numpy.lib.format
+# cleanup[3] wiping numpy.lib._format_impl
+# cleanup[3] wiping numpy.lib._utils_impl
+# cleanup[3] wiping numpy.lib._nanfunctions_impl
+# cleanup[3] wiping numpy.lib._arrayterator_impl
+# cleanup[3] wiping numpy.lib._arraysetops_impl
+# cleanup[3] wiping numpy.lib._arraypad_impl
+# cleanup[3] wiping numpy.lib._index_tricks_impl
+# destroy numpy.matrixlib
+# destroy numpy.matrixlib.defmatrix
+# cleanup[3] wiping numpy.lib._function_base_impl
+# cleanup[3] wiping numpy.lib._histograms_impl
+# cleanup[3] wiping numpy.linalg._umath_linalg
+# cleanup[3] wiping numpy.lib.array_utils
+# cleanup[3] wiping numpy.lib._twodim_base_impl
+# cleanup[3] wiping numpy.lib._stride_tricks_impl
+# cleanup[3] wiping numpy.lib._array_utils_impl
+# cleanup[3] wiping numpy._core._internal
+# cleanup[3] wiping ctypes
+# destroy ctypes._endian
+# cleanup[3] wiping _ctypes
+# cleanup[3] wiping numpy._core._dtype_ctypes
+# cleanup[3] wiping numpy._core._dtype
+# cleanup[3] wiping numpy._core._add_newdocs_scalars
+# cleanup[3] wiping numpy._core._add_newdocs
+# cleanup[3] wiping numpy._core.records
+# cleanup[3] wiping numpy._core.getlimits
+# cleanup[3] wiping numpy._core.function_base
+# cleanup[3] wiping numpy._core.einsumfunc
+# cleanup[3] wiping numpy._core.numeric
+# cleanup[3] wiping numpy._core.arrayprint
+# cleanup[3] wiping numpy._core._asarray
+# cleanup[3] wiping numpy._core._ufunc_config
+# cleanup[3] wiping numpy._core.shape_base
+# cleanup[3] wiping numpy._core.fromnumeric
+# cleanup[3] wiping numpy._core._methods
+# cleanup[3] wiping numpy._core.numerictypes
+# destroy numbers
+# cleanup[3] wiping numpy._core._type_aliases
+# cleanup[3] wiping numpy._core._string_helpers
+# cleanup[3] wiping numpy._core.umath
+# cleanup[3] wiping numpy._core.multiarray
+# cleanup[3] wiping numpy._core.overrides
+# cleanup[3] wiping numpy._utils._inspect
+# cleanup[3] wiping numpy._core._multiarray_umath
+# cleanup[3] wiping numpy._core._exceptions
+# cleanup[3] wiping datetime
+# cleanup[3] wiping _datetime
+# cleanup[3] wiping numpy._utils._conversions
+# cleanup[3] wiping subprocess
+# destroy locale
+# cleanup[3] wiping msvcrt
+# destroy msvcrt
+# cleanup[3] wiping signal
+# cleanup[3] wiping _locale
+# cleanup[3] wiping heapq
+# cleanup[3] wiping _heapq
+# destroy _heapq
+# cleanup[3] wiping shlex
+# cleanup[3] wiping pyspark.cloudpickle
+# destroy pyspark.cloudpickle.cloudpickle
+# cleanup[3] wiping uuid
+# cleanup[3] wiping _uuid
+# destroy _uuid
+# cleanup[3] wiping dataclasses
+# destroy keyword
+# cleanup[3] wiping pyspark.errors.exceptions.base
+# cleanup[3] wiping pickle
+# destroy _compat_pickle
+# cleanup[3] wiping _pickle
+# cleanup[3] wiping logging
+# cleanup[3] wiping atexit
+# cleanup[3] wiping string
+# cleanup[3] wiping _string
+# destroy _string
+# cleanup[3] wiping importlib.readers
+# cleanup[3] wiping importlib.resources.readers
+# cleanup[3] wiping importlib.resources._itertools
+# cleanup[3] wiping zipfile
+# destroy zipfile._path
+# destroy bz2
+# destroy lzma
+# cleanup[3] wiping zipfile._path.glob
+# cleanup[3] wiping struct
+# cleanup[3] wiping _struct
+# cleanup[3] wiping importlib.util
+# cleanup[3] wiping importlib._abc
+# cleanup[3] wiping binascii
+# destroy binascii
+# cleanup[3] wiping importlib.resources
+# destroy importlib.resources._adapters
+# destroy importlib.resources._legacy
+# destroy importlib.resources._itertools
+# destroy importlib.resources.readers
+# cleanup[3] wiping importlib.resources._common
+# cleanup[3] wiping importlib.resources.abc
+# cleanup[3] wiping tempfile
+# cleanup[3] wiping random
+# cleanup[3] wiping _sha2
+# cleanup[3] wiping _random
+# cleanup[3] wiping bisect
+# cleanup[3] wiping _bisect
+# destroy _bisect
+# cleanup[3] wiping shutil
+# cleanup[3] wiping _lzma
+# cleanup[3] wiping _bz2
+# cleanup[3] wiping _compression
+# cleanup[3] wiping zlib
+# cleanup[3] wiping pathlib
+# destroy fnmatch
+# cleanup[3] wiping urllib.parse
+# destroy ipaddress
+# cleanup[3] wiping urllib
+# destroy urllib.parse
+# cleanup[3] wiping posixpath
+# cleanup[3] wiping json
+# destroy json.decoder
+# destroy json.encoder
+# cleanup[3] wiping json.scanner
+# cleanup[3] wiping _json
+# cleanup[3] wiping inspect
+# destroy token
+# cleanup[3] wiping importlib.machinery
+# cleanup[3] wiping importlib
+# destroy importlib._abc
+# destroy importlib.machinery
+# destroy importlib.resources
+# destroy importlib.util
+# destroy importlib.readers
+# cleanup[3] wiping importlib._bootstrap_external
+# cleanup[3] wiping importlib._bootstrap
+# cleanup[3] wiping dis
+# cleanup[3] wiping opcode
+# cleanup[3] wiping _opcode
+# destroy _opcode
+# cleanup[3] wiping ast
+# cleanup[3] wiping pyspark.errors.exceptions.tblib
+# cleanup[3] wiping socket
+# destroy errno
+# cleanup[3] wiping selectors
+# cleanup[3] wiping select
+# cleanup[3] wiping math
+# cleanup[3] wiping _socket
+# cleanup[3] wiping traceback
+# destroy textwrap
+# cleanup[3] wiping linecache
+# cleanup[3] wiping tokenize
+# cleanup[3] wiping _tokenize
+# cleanup[3] wiping threading
+# cleanup[3] wiping platform
+# cleanup[3] wiping _wmi
+# destroy _wmi
+# cleanup[3] wiping copy
+# cleanup[3] wiping weakref
+# cleanup[3] wiping typing
+# cleanup[3] wiping _typing
+# cleanup[3] wiping warnings
+# cleanup[3] wiping re
+# destroy re._constants
+# destroy re._casefix
+# destroy re._compiler
+# cleanup[3] wiping re._parser
+# cleanup[3] wiping _sre
+# cleanup[3] wiping enum
+# cleanup[3] wiping contextlib
+# cleanup[3] wiping copyreg
+# cleanup[3] wiping collections.abc
+# cleanup[3] wiping functools
+# cleanup[3] wiping _functools
+# cleanup[3] wiping types
+# cleanup[3] wiping collections
+# destroy collections.abc
+# cleanup[3] wiping _collections
+# cleanup[3] wiping operator
+# cleanup[3] wiping _operator
+# cleanup[3] wiping itertools
+# cleanup[3] wiping os
+# cleanup[3] wiping os.path
+# destroy genericpath
+# cleanup[3] wiping ntpath
+# cleanup[3] wiping _winapi
+# cleanup[3] wiping _collections_abc
+# cleanup[3] wiping stat
+# cleanup[3] wiping _stat
+# destroy _stat
+# cleanup[3] wiping io
+# cleanup[3] wiping abc
+# cleanup[3] wiping _abc
+# cleanup[3] wiping _signal
+# destroy _signal
+# cleanup[3] wiping encodings.cp1252
+# cleanup[3] wiping encodings.utf_8
+# cleanup[3] wiping encodings
+# destroy codecs
+# destroy encodings.aliases
+# destroy encodings.utf_8
+# destroy encodings.cp1252
+# cleanup[3] wiping _codecs
+# cleanup[3] wiping faulthandler
+# cleanup[3] wiping time
+# cleanup[3] wiping _frozen_importlib_external
+# cleanup[3] wiping nt
+# cleanup[3] wiping marshal
+# cleanup[3] wiping _io
+# cleanup[3] wiping winreg
+# cleanup[3] wiping _weakref
+# cleanup[3] wiping _warnings
+# cleanup[3] wiping _thread
+# cleanup[3] wiping _imp
+# cleanup[3] wiping _frozen_importlib
+# cleanup[3] wiping sys
+# cleanup[3] wiping builtins
+# destroy decimal
+# destroy _datetime
+# destroy sys.monitoring
+# destroy _socket
+# destroy winreg
+# destroy _operator
+# destroy _struct
+# destroy _typing
+# destroy stat
+# destroy numpy._core._exceptions
+# destroy numpy._core.multiarray
+# destroy numpy._core.umath
+# destroy numpy._core._string_helpers
+# destroy numpy._core._type_aliases
+# destroy numpy._core.numerictypes
+# destroy numpy._core._methods
+# destroy numpy._core.fromnumeric
+# destroy numpy._core.shape_base
+# destroy numpy._core._ufunc_config
+# destroy numpy._core._asarray
+# destroy numpy._core.arrayprint
+# destroy numpy._core.einsumfunc
+# destroy numpy._core.function_base
+# destroy numpy._core.getlimits
+# destroy numpy._core.records
+# destroy numpy._core._add_newdocs
+# destroy numpy._core._add_newdocs_scalars
+# destroy numpy._core._dtype
+# destroy numpy._core._dtype_ctypes
+# destroy numpy._core._internal
+# destroy numpy.lib._array_utils_impl
+# destroy numpy.lib._stride_tricks_impl
+# destroy numpy.lib._twodim_base_impl
+# destroy numpy.lib.array_utils
+# destroy numpy.lib._histograms_impl
+# destroy numpy.lib._function_base_impl
+# destroy numpy.lib._index_tricks_impl
+# destroy numpy.lib._arraypad_impl
+# destroy numpy.lib._arraysetops_impl
+# destroy numpy.lib._arrayterator_impl
+# destroy numpy.lib._nanfunctions_impl
+# destroy numpy.lib._utils_impl
+# destroy numpy.lib._format_impl
+# destroy numpy.lib.format
+# destroy numpy.lib._datasource
+# destroy numpy.lib._iotools
+# destroy numpy.lib._npyio_impl
+# destroy numpy.lib._ufunclike_impl
+# destroy numpy.lib._type_check_impl
+# destroy numpy.lib._polynomial_impl
+# destroy numpy.lib._shape_base_impl
+# destroy numpy.lib._version
+# destroy numpy.lib.introspect
+# destroy numpy.lib.mixins
+# destroy numpy.lib.npyio
+# destroy numpy.lib._scimath_impl
+# destroy numpy.lib.scimath
+# destroy numpy.lib.stride_tricks
+# destroy ast
+# destroy numpy._core.numeric
+# destroy re._parser
+# destroy _tokenize
+# destroy bisect
+# destroy calendar
+# destroy ctypes
+# destroy pyspark.sql.utils
+# destroy filecmp
+# destroy importlib.resources.abc
+# destroy importlib.resources._common
+# destroy string
+# destroy selectors
+# destroy cProfile
+# destroy pstats
+# destroy linecache
+# destroy copy
+# destroy faulthandler
+# destroy collections
+# destroy pyspark.cloudpickle
+# destroy gc
+# destroy random
+# destroy heapq
+# destroy array
+# destroy ntpath
+# destroy atexit
+# destroy shlex
+# destroy tempfile
+# destroy shutil
+# destroy signal
+# destroy pyspark.accumulators
+# destroy _random
+# destroy zlib
+# destroy encodings
+# destroy _locale
+# destroy json.scanner
+# destroy _json
+# destroy queue
+# destroy pyspark
+# destroy _compression
+# destroy posixpath
+# destroy zipfile
+# destroy contextlib
+# destroy pathlib
+# destroy zipfile._path.glob
+# destroy _sha2
+# destroy _winapi
+# destroy base64
+# destroy decimal
+# destroy select
+# destroy subprocess
+# destroy _bz2
+# destroy _lzma
+# destroy _lsprof
+# destroy _collections_abc
+# destroy abc
+# destroy copyreg
+# destroy dataclasses
+# destroy dis
+# destroy itertools
+# destroy opcode
+# destroy pickle
+# destroy struct
+# destroy threading
+# destroy typing
+# destroy _pickle
+# destroy pyspark.errors.exceptions.tblib
+# destroy pyspark.errors.exceptions.base
+# destroy pyspark.errors.exceptions.captured
+# destroy _zoneinfo
+# destroy zoneinfo._common
+# destroy _weakref
+# destroy _queue
+# destroy __future__
+# destroy importlib
+# destroy inspect
+# destroy io
+# destroy pkgutil
+# destroy platform
+# destroy re
+# destroy tokenize
+# destroy urllib
+# destroy logging
+# destroy traceback
+# destroy weakref
+# destroy py4j.protocol
+# destroy socket
+# destroy uuid
+# destroy datetime
+# destroy json
+# destroy os
+# destroy sysconfig
+# destroy _thread
+# destroy _frozen_importlib_external
+# destroy _imp
+# destroy _io
+# destroy marshal
+# destroy time
+# destroy _warnings
+# destroy types
+# clear sys.meta_path
+# clear sys.modules
+# destroy _frozen_importlib
+# destroy _sre
+# destroy sys
+# destroy _codecs
+# clear sys.audit hooks
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder\app>
