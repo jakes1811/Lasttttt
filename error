@@ -1,1 +1,163 @@
-"%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Scripts\python.exe" -c "import sys,pyspark; print(sys.version); print(pyspark.__version__); from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[2]').appName('WorkerTest').getOrCreate(); print(s.sparkContext.parallelize([1,2,3]).map(lambda x:x*2).collect()); s.stop()"
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder>"%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Scripts\python.exe" -c "import sys,pyspark; print(sys.version); print(pyspark.__version__); from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[2]').appName('WorkerTest').getOrCreate(); print(s.sparkContext.parallelize([1,2,3]).map(lambda x:x*2).collect()); s.stop()"
+3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]
+4.1.1
+WARNING: Using incubator modules: jdk.incubator.vector
+26/12/07 09:50:27 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://cwiki.apache.org/confluence/display/HADOOP2/WindowsProblems
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+26/12/07 09:50:56 ERROR Executor: Exception in task 1.0 in stage 0.0 (TID 1)
+org.apache.spark.SparkException: Python worker failed to connect back.
+        at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:281)
+        at org.apache.spark.api.python.PythonWorkerFactory.create(PythonWorkerFactory.scala:154)
+        at org.apache.spark.SparkEnv.createPythonWorker(SparkEnv.scala:158)
+        at org.apache.spark.api.python.BasePythonRunner.compute(PythonRunner.scala:309)
+        at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:72)
+        at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+        at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+        at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:180)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$5(Executor.scala:716)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:719)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.net.SocketTimeoutException: Timed out while waiting for the Python worker to connect back
+        at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:263)
+        ... 17 more
+26/12/07 09:50:56 WARN TaskSetManager: Lost task 1.0 in stage 0.0 (TID 1) (LTCH-5CD141FRRH executor driver): org.apache.spark.SparkException: Python worker failed to connect back.
+        at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:281)
+        at org.apache.spark.api.python.PythonWorkerFactory.create(PythonWorkerFactory.scala:154)
+        at org.apache.spark.SparkEnv.createPythonWorker(SparkEnv.scala:158)
+        at org.apache.spark.api.python.BasePythonRunner.compute(PythonRunner.scala:309)
+        at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:72)
+        at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+        at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+        at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:180)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$5(Executor.scala:716)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:719)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.net.SocketTimeoutException: Timed out while waiting for the Python worker to connect back
+        at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:263)
+        ... 17 more
+
+26/12/07 09:50:56 ERROR TaskSetManager: Task 1 in stage 0.0 failed 1 times; aborting job
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\core\rdd.py", line 1700, in collect
+    sock_info = self.ctx._jvm.PythonRDD.collectAndServe(self._jrdd.rdd())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 263, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\py4j\protocol.py", line 327, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling z:org.apache.spark.api.python.PythonRDD.collectAndServe.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Task 1 in stage 0.0 failed 1 times, most recent failure: Lost task 1.0 in stage 0.0 (TID 1) (LTCH-5CD141FRRH executor driver): org.apache.spark.SparkException: Python worker failed to connect back.
+        at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:281)
+        at org.apache.spark.api.python.PythonWorkerFactory.create(PythonWorkerFactory.scala:154)
+        at org.apache.spark.SparkEnv.createPythonWorker(SparkEnv.scala:158)
+        at org.apache.spark.api.python.BasePythonRunner.compute(PythonRunner.scala:309)
+        at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:72)
+        at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+        at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+        at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:180)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$5(Executor.scala:716)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:719)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.net.SocketTimeoutException: Timed out while waiting for the Python worker to connect back
+        at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:263)
+        ... 17 more
+
+Driver stacktrace:
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$3(DAGScheduler.scala:3122)
+        at scala.Option.getOrElse(Option.scala:201)
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:3122)
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:3114)
+        at scala.collection.immutable.List.foreach(List.scala:323)
+        at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:3114)
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:1303)
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:1303)
+        at scala.Option.foreach(Option.scala:437)
+        at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:1303)
+        at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:3397)
+        at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:3328)
+        at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:3317)
+        at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:50)
+        at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:1017)
+        at org.apache.spark.SparkContext.runJob(SparkContext.scala:2496)
+        at org.apache.spark.SparkContext.runJob(SparkContext.scala:2517)
+        at org.apache.spark.SparkContext.runJob(SparkContext.scala:2536)
+        at org.apache.spark.SparkContext.runJob(SparkContext.scala:2561)
+        at org.apache.spark.rdd.RDD.$anonfun$collect$1(RDD.scala:1057)
+        at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+        at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+        at org.apache.spark.rdd.RDD.withScope(RDD.scala:417)
+        at org.apache.spark.rdd.RDD.collect(RDD.scala:1056)
+        at org.apache.spark.api.python.PythonRDD$.collectAndServe(PythonRDD.scala:205)
+        at org.apache.spark.api.python.PythonRDD.collectAndServe(PythonRDD.scala)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:282)
+        at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+        at py4j.commands.CallCommand.execute(CallCommand.java:79)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Python worker failed to connect back.
+        at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:281)
+        at org.apache.spark.api.python.PythonWorkerFactory.create(PythonWorkerFactory.scala:154)
+        at org.apache.spark.SparkEnv.createPythonWorker(SparkEnv.scala:158)
+        at org.apache.spark.api.python.BasePythonRunner.compute(PythonRunner.scala:309)
+        at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:72)
+        at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+        at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+        at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:180)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$5(Executor.scala:716)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:719)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        ... 1 more
+Caused by: java.net.SocketTimeoutException: Timed out while waiting for the Python worker to connect back
+        at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:263)
+        ... 17 more
+
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder>SUCCESS: The process with PID 22888 (child process of PID 25232) has been terminated.
+SUCCESS: The process with PID 25232 (child process of PID 18588) has been terminated.
+SUCCESS: The process with PID 18588 (child process of PID 25636) has been terminated.
+
+
+(.venv-v6) C:\Users\2000209445\Desktop\New_folder>
