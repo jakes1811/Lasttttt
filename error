@@ -1,1 +1,1 @@
-"%GOLD_PY%" -c "import sys; sys.path.insert(0,r'%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\lib\pyspark.zip'); from pyspark.worker import main; print('WORKER MAIN:',main); print('WORKER STARTUP IMPORT OK')"
+"%GOLD_PY%" -c "import socket; s=socket.socket(); s.bind(('127.0.0.1',0)); s.listen(1); print('TCP BIND OK:',s.getsockname()); s.close()"
