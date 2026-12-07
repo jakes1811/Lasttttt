@@ -1,1 +1,1 @@
-"%GOLD_PY%" -c "import sys,struct,platform,pyspark,py4j; print('PYTHON:',sys.version); print('BITS:',struct.calcsize('P')*8); print('ARCH:',platform.machine()); print('PYSPARK:',pyspark.__version__); print('PY4J:',py4j.__version__); print('EXECUTABLE:',sys.executable)"
+"%USERPROFILE%\Desktop\New_folder\.venv-v6\Scripts\python.exe" -c "import sys,pyspark,delta; print('PYTHON:',sys.executable); print('PYSPARK:',pyspark.__version__); print('DELTA:',delta.__version__ if hasattr(delta,'__version__') else 'version not exposed')"
