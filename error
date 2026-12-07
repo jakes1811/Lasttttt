@@ -1,1 +1,1 @@
-"%GOLD_PY%" -c "import sys,os,pyspark,pyspark.worker; print('PYTHON:',sys.executable); print('VERSION:',sys.version); print('PYSPARK:',pyspark.__version__); print('WORKER MODULE:',pyspark.worker.__file__); print('PYTHONHOME:',os.environ.get('PYTHONHOME')); print('PYTHONPATH:',os.environ.get('PYTHONPATH'))"
+"%GOLD_PY%" -c "import sys,pyspark,pyspark.cloudpickle,py4j; print('PYTHON OK:',sys.executable); print('PYSPARK CLOUDPICKLE:',pyspark.cloudpickle.__file__); print('PY4J:',py4j.__version__); print('IMPORTS OK')"
