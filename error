@@ -1,1 +1,1 @@
-"%GOLD_PY%" -c "import sys,pyspark,pyspark.cloudpickle,py4j; print('PYTHON OK:',sys.executable); print('PYSPARK CLOUDPICKLE:',pyspark.cloudpickle.__file__); print('PY4J:',py4j.__version__); print('IMPORTS OK')"
+"%GOLD_PY%" -c "from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[1]').appName('WorkerDiagnostic').config('spark.python.worker.faulthandler.enabled','true').config('spark.python.worker.reuse','false').getOrCreate(); s.sparkContext.setLogLevel('INFO'); print('RESULT:',s.sparkContext.parallelize([1],1).map(lambda x:x+1).collect()); s.stop()"
