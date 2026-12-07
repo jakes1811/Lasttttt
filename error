@@ -1,5 +1,1 @@
-set "PYTHONVERBOSE=1"
-set "PYTHONFAULTHANDLER=1"
-"%GOLD_PY%" -c "from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[1]').appName('WorkerTrace').config('spark.driver.host','127.0.0.1').config('spark.driver.bindAddress','127.0.0.1').config('spark.python.worker.reuse','false').getOrCreate(); print(s.sparkContext.parallelize([1],1).map(lambda x:x+1).collect()); s.stop()" > "%TEMP%\spark-worker-debug.txt
-" 2>&1
-findstr /i /c:"Fatal Python error" /c:"Traceback" /c:"ModuleNotFoundError" /c:"ImportError" /c:"worker.py" /c:"ConnectionRefused" "%TEMP%\spark-worker-debug.txt"
+findstr /n /i /c:"PYTHONPATH" /c:"PYTHONHOME" /c:"python.exe" /c:"Fatal" /c:"Error" /c:"Exception" /c:"Traceback" "%TEMP%\spark-worker-debug.txt"
