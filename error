@@ -1,1 +1,1 @@
-set "PYTHONVERBOSE=" & "%GOLD_PY%" -c "import os; p=r'%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark\python\pyspark\worker.py'; print('WORKER FILE:',p); print('EXISTS:',os.path.isfile(p)); print('SIZE:',os.path.getsize(p) if os.path.isfile(p) else 'missing')"
+"%GOLD_PY%" -c "import os; root=r'%USERPROFILE%\Desktop\FINTEL_UPDATE\gold_venv\Lib\site-packages\pyspark'; print('PYSPARK FOLDER:',os.path.isdir(root)); print('WORKER FILES:'); [print(os.path.join(d,f)) for d,ds,fs in os.walk(root) for f in fs if f.lower() in ('worker.py','pyspark.zip')]"
